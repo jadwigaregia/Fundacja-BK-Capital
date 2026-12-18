@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Informacja RODO i Polityka Prywatności | Fundacja BK Capital</title>
-    <meta name="description" content="Oficjalna Polityka Prywatności oraz zasady przetwarzania danych osobowych (RODO) i plików cookies w Fundacji BK Capital z siedzibą w Krakowie.">
+    <title>Polityka Prywatności i RODO | Fundacja BK Capital</title>
+    <meta name="description" content="Polityka prywatności oraz klauzula informacyjna RODO dla beneficjentów, wolontariuszy i darczyńców Fundacji BK Capital (KRS: 0000861638).">
     <meta name="robots" content="index, follow">
+
+    <!-- Ikona strony (Favicon) -->
+    <link rel="icon" type="image/jpeg" sizes="32x32" href="favicon.jpg">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.jpg">
+    <link rel="shortcut icon" href="favicon.jpg">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -39,6 +44,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
+        .krs-value { font-variant-numeric: tabular-nums; white-space: nowrap; letter-spacing: -0.035em; }
         body { 
             font-family: 'Plus Jakarta Sans', sans-serif; 
             background-color: #f8fafc; 
@@ -52,22 +58,31 @@
         .navy-gradient-bg {
             background: linear-gradient(135deg, #244768 0%, #17324f 100%);
         }
+        .luxury-card-light {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.05);
+        }
         .glass-nav-light {
             background: rgba(255, 255, 255, 0.92);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
         }
+        .hero-pattern-light {
+            background-image: radial-gradient(rgba(36, 71, 104, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+        }
     </style>
 </head>
-<body class="min-h-screen flex flex-col antialiased selection:bg-bk-blue selection:text-white relative">
+<body class="min-h-screen flex flex-col antialiased selection:bg-bk-blue selection:text-white">
 
     <!-- PASEK REJESTROWY TOP -->
-    <div class="bg-bk-slate text-slate-200 text-[11px] py-2.5 px-6 border-b border-slate-800">
+    <div class="bg-bk-slate text-slate-200 text-[11px] py-2.5 px-3 sm:px-6 border-b border-slate-800">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
             <div class="flex flex-wrap items-center justify-center md:justify-start gap-4">
-                <span class="flex items-center gap-1.5 font-bold text-sky-300 uppercase tracking-widest text-[10px]">
-                    <span class="w-2 h-2 rounded-full bg-sky-300 animate-pulse"></span>
-                    KRS: 0000861638 &bull; NIP: 6793206112 &bull; REGON: 387222545
+                <span class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-bold text-sky-300 uppercase tracking-normal sm:tracking-widest text-[9px] sm:text-[10px]">
+                    <span class="w-2 h-2 rounded-full bg-sky-300" aria-hidden="true"></span>
+                    <span>ORGANIZACJA NON-PROFIT</span><span aria-hidden="true">&bull;</span><span>KRS: <span class="krs-value">0000861638</span></span><span aria-hidden="true">&bull;</span><span>NIP: <span class="krs-value">6793206112</span></span><span aria-hidden="true">&bull;</span><span>REGON: <span class="krs-value">387222545</span></span>
                 </span>
                 <span class="hidden lg:inline text-slate-600">|</span>
                 <span class="hidden lg:inline text-slate-300">Siedziba: <strong class="text-white">ul. Celna 13/17, Kraków</strong></span>
@@ -77,87 +92,249 @@
 
     <!-- NAVBAR -->
     <header class="sticky top-0 z-50 glass-nav-light border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-3.5 group" aria-label="Strona główna Fundacji BK Capital">
-                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-800 to-blue-900 p-0.5 shadow-md shadow-blue-900/15 group-hover:scale-105 transition-transform">
-                    <div class="w-full h-full bg-bk-slate rounded-[10px] flex items-center justify-center font-sans font-black text-xl text-sky-300">
-                        BK
-                    </div>
-                </div>
-                <div class="flex flex-col">
-                    <span class="font-sans text-2xl font-bold tracking-tight text-bk-slate leading-none">BK CAPITAL</span>
-                    <span class="text-[9px] font-extrabold tracking-[0.3em] text-bk-blue uppercase mt-1">FUNDACJA KRAKÓW</span>
-                </div>
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 min-h-16 sm:h-20 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center group" aria-label="Powrót do strony głównej Fundacji BK Capital">
+                <img src="logo.jpg" alt="Fundacja BK Capital Logo" class="h-10 sm:h-12 w-auto max-w-[150px] sm:max-w-none object-contain group-hover:scale-105 transition-transform">
             </a>
 
-            <a href="index.html" class="px-5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-bk-slate font-extrabold text-xs uppercase tracking-wider transition-all border border-slate-300">
-                &larr; Powrót do Strony Główniej
-            </a>
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-bk-slate font-bold text-xs hover:bg-slate-50 transition-colors">
+                    &larr; Strona główna
+                </a>
+                <a href="index.html#kontakt" class="hidden sm:inline-block px-5 py-2.5 rounded-xl navy-gradient-bg text-white font-extrabold text-xs uppercase tracking-wider hover:brightness-110 transition-all shadow-md shadow-blue-900/15">
+                    Skorzystaj ze wsparcia
+                </a>
+            </div>
         </div>
     </header>
 
-    <!-- TREŚĆ POLITYKI PRYWATNOŚCI -->
-    <main class="flex-grow py-12 px-6">
-        <div class="max-w-4xl mx-auto bg-white p-8 sm:p-14 rounded-3xl border border-slate-200 shadow-xl space-y-8">
-            
-            <div class="border-b border-slate-200 pb-6 space-y-2">
-                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue block">Dokument Formalny</span>
-                <h1 class="font-sans text-3xl sm:text-4xl font-bold text-bk-slate">Informacja RODO i Polityka Prywatności</h1>
-                <p class="text-slate-500 text-xs">Ostatnia aktualizacja: 12 października 2026 r.</p>
+    <!-- NAGŁÓWEK DOKUMENTU -->
+    <section class="pt-12 pb-14 px-6 hero-pattern-light bg-white border-b border-slate-200">
+        <div class="max-w-4xl mx-auto space-y-4">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-bk-blue text-xs font-bold uppercase tracking-widest">
+                🛡️ Ochrona Danych Osobowych (RODO / GDPR)
             </div>
-
-            <div class="space-y-6 text-slate-600 text-xs sm:text-sm leading-relaxed">
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">1. Administrator danych</h2>
-                    <p>Administratorem Twoich danych osobowych jest <strong>Fundacja BK Capital</strong> z siedzibą przy ul. Celnej 13/17, 30-507 Kraków, wpisana do Krajowego Rejestru Sądowego pod numerem <strong>KRS: 0000861638</strong>, NIP: 6793206112, REGON: 387222545.</p>
-                    <p>Kontakt w sprawach danych osobowych: <a href="mailto:kontakt@fundacjabkcapital.pl" class="text-bk-blue font-bold hover:underline">kontakt@fundacjabkcapital.pl</a>, tel. <a href="tel:+48664901126" class="text-bk-blue font-bold hover:underline">+48 664 901 126</a>.</p>
-                </section>
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">2. Cele, podstawy i okres przetwarzania</h2>
-                    <ul class="list-disc pl-5 space-y-2">
-                        <li><strong>Odpowiedź na wiadomość i prowadzenie korespondencji:</strong> dane podane w formularzu, e-mailu lub podczas rozmowy przetwarzamy w celu obsługi zapytania. Podstawą jest nasz prawnie uzasadniony interes polegający na prowadzeniu korespondencji i udzieleniu odpowiedzi (art. 6 ust. 1 lit. f RODO). Dane przechowujemy przez czas potrzebny do obsługi sprawy, a następnie do upływu okresu przedawnienia ewentualnych roszczeń.</li>
-                        <li><strong>Obowiązki prawne:</strong> jeżeli kontakt prowadzi do powstania obowiązków wynikających z przepisów, dane przetwarzamy w zakresie i przez czas wymagany prawem (art. 6 ust. 1 lit. c RODO).</li>
-                        <li><strong>Utrzymanie i bezpieczeństwo strony:</strong> dane techniczne zapisywane w logach serwera mogą być przetwarzane w celu administrowania serwisem i ochrony przed nadużyciami, na podstawie prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO), przez okres wynikający z ustawień i potrzeb bezpieczeństwa systemu.</li>
-                    </ul>
-                </section>
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">3. Odbiorcy danych</h2>
-                    <p>Dane mogą być udostępniane upoważnionym osobom działającym na rzecz Fundacji oraz dostawcom usług niezbędnych do obsługi strony i korespondencji, w szczególności usług IT, poczty elektronicznej, hostingu oraz formularza kontaktowego Formspree. Dostawcy przetwarzają dane w zakresie potrzebnym do świadczenia usług i na warunkach opisanych w ich dokumentacji. Dane nie są sprzedawane.</p>
-                </section>
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">4. Przekazywanie danych poza EOG</h2>
-                    <p>Korzystanie z usług zewnętrznych dostawców, takich jak Formspree lub Google po załadowaniu mapy, może wiązać się z przekazaniem danych technicznych, a w przypadku formularza także jego treści, poza Europejski Obszar Gospodarczy. Takie przekazanie odbywa się na zasadach i z zastosowaniem zabezpieczeń określonych przez danego dostawcę. Szczegóły znajdują się w dokumentacji prywatności tych usług.</p>
-                </section>
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">5. Prawa osób, których dane dotyczą</h2>
-                    <p>Masz prawo żądać dostępu do danych, ich sprostowania, usunięcia lub ograniczenia przetwarzania, a także wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie. W przypadkach przewidzianych prawem możesz również zażądać przeniesienia danych. W celu realizacji praw napisz na adres e-mail wskazany powyżej.</p>
-                    <p>Przysługuje Ci prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych. Podanie danych jest dobrowolne, ale może być konieczne, abyśmy mogli odpowiedzieć na wiadomość.</p>
-                </section>
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">6. Zautomatyzowane decyzje</h2>
-                    <p>Dane przekazane Fundacji nie są wykorzystywane do podejmowania decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, w tym do profilowania wywołującego skutki prawne lub podobnie istotnie wpływającego na użytkownika.</p>
-                </section>
-                <section class="space-y-2">
-                    <h2 class="font-sans text-lg font-bold text-bk-slate">7. Pliki cookies i mapa</h2>
-                    <p>Strona nie uruchamia obecnie narzędzi analitycznych ani reklamowych. Opcjonalna mapa Google jest ładowana dopiero po jej zaakceptowaniu w komunikacie cookies. Wybór zamyka komunikat do czasu odświeżenia lub ponownego otwarcia strony i nie jest zapisywany w trwałym pliku cookie ani pamięci lokalnej przeglądarki.</p>
-                    <p>Szczegóły dotyczące cookies i usług zewnętrznych opisuje <a href="polityka-cookies.html" class="text-bk-blue font-bold hover:underline">polityka plików cookies</a>.</p>
-                </section>
-            </div>
+            <h1 class="font-sans text-3xl sm:text-5xl font-extrabold text-bk-slate leading-tight tracking-tight">
+                Polityka Prywatności i Klauzula Informacyjna <span class="navy-gradient-text">Fundacji BK Capital</span>
+            </h1>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Niniejszy dokument wyjaśnia zasady przetwarzania danych osobowych beneficjentów bezpłatnych programów statutowych, kandydatów na wolontariuszy, wolontariuszy, partnerów społecznych oraz osób odwiedzających stronę internetową Fundacji BK Capital.
+            </p>
+            <p class="text-xs text-slate-400 font-medium">Ostatnia aktualizacja: grudzień 2026 r.</p>
         </div>
+    </section>
 
-            <div class="pt-6 border-t border-slate-200 flex justify-between items-center text-xs text-slate-500">
-                <p>&copy; 2026 Fundacja BK Capital. Wszystkie prawa zastrzeżone.</p>
-                <a href="index.html" class="text-bk-blue font-bold hover:underline">Strona Główna &rarr;</a>
+    <!-- TREŚĆ POLITYKI PRYWATNOŚCI -->
+    <main class="flex-grow py-14 px-6">
+        <div class="max-w-4xl mx-auto space-y-8">
+
+            <!-- SPIS TREŚCI -->
+            <nav aria-label="Spis treści polityki prywatności" class="luxury-card-light p-6 sm:p-8 rounded-3xl bg-white">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue block mb-4">Spis sekcji dokumentu</span>
+                <div class="grid sm:grid-cols-2 gap-2.5 text-xs font-semibold text-slate-700">
+                    <a href="#administrator" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">1. Administrator Danych Osobowych</a>
+                    <a href="#cele-i-podstawy" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">2. Cele i podstawy prawne (Beneficjenci i Wolontariusze)</a>
+                    <a href="#zakres-danych" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">3. Zakres przetwarzanych danych i dobrowolność</a>
+                    <a href="#odbiorcy" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">4. Odbiorcy danych i podmioty zewnętrzne</a>
+                    <a href="#okres-przechowywania" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">5. Okres przechowywania danych</a>
+                    <a href="#prawa" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">6. Prawa osób, których dane dotyczą</a>
+                    <a href="#cookies-i-narzedzia" class="p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 hover:text-bk-blue transition-colors">7. Pliki cookies, mapa Google i brak profilowania</a>
+                </div>
+            </nav>
+
+            <!-- 1. ADMINISTRATOR -->
+            <section id="administrator" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 01</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Administrator Danych Osobowych</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Administratorem Twoich danych osobowych w rozumieniu Rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (ogólne rozporządzenie o ochronie danych – dalej <strong>„RODO”</strong>) jest:
+                </p>
+                <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm space-y-1.5 text-slate-700">
+                    <p><strong class="text-bk-slate">FUNDACJA BK CAPITAL</strong> (organizacja pozarządowa non-profit)</p>
+                    <p>Siedziba: <strong>ul. Celna 13/17, 30-507 Kraków</strong></p>
+                    <p>KRS: <span class="krs-value font-semibold">0000861638</span> &bull; NIP: <span class="krs-value font-semibold">6793206112</span> &bull; REGON: <span class="krs-value font-semibold">387222545</span></p>
+                    <p>E-mail do spraw ochrony danych: <a href="mailto:kontakt@fundacjabkcapital.pl" class="text-bk-blue font-bold underline">kontakt@fundacjabkcapital.pl</a></p>
+                    <p>Telefon kontaktowy: <a href="tel:+48664901126" class="text-bk-blue font-bold">+48 664 901 126</a></p>
+                </div>
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    We wszelkich sprawach związanych z przetwarzaniem danych osobowych oraz realizacją praw wynikających z RODO możesz skontaktować się bezpośrednio z Administratorem listownie na adres siedziby lub drogą elektroniczną.
+                </p>
+            </section>
+
+            <!-- 2. CELE I PODSTAWY PRAWNE -->
+            <section id="cele-i-podstawy" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-6">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 02</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Kogo dotyczą dane, w jakich celach i na jakiej podstawie je przetwarzamy?</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Fundacja BK Capital gromadzi dane osobowe wyłącznie w zakresie niezbędnym do realizacji celów statutowych pożytku publicznego i w formule non-profit:
+                </p>
+
+                <div class="space-y-4">
+                    <div class="p-6 rounded-2xl bg-blue-50/60 border border-blue-200 space-y-2">
+                        <h3 class="font-bold text-bk-slate text-base">A. Beneficjenci programów statutowych i uczestnicy warsztatów</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Dotyczy osób zgłaszających się po bezpłatne wsparcie merytoryczne, uczestników kursów języka polskiego, szkoleń z edukacji prawnej i ekonomicznej oraz osób i lokalnych inicjatyw objętych pomocą w kryzysie.
+                        </p>
+                        <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
+                            <li><strong>Cel:</strong> kwalifikacja do programu pomocowego, organizacja bezpłatnych warsztatów/konsultacji, kontakt organizacyjny oraz udokumentowanie realizacji działań statutowych Fundacji.</li>
+                            <li><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO (podjęcie działań na żądanie osoby przed objęciem wsparciem i realizacja regulaminu programu/wsparcia) oraz art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes Fundacji polegający na rozliczalności i dokumentowaniu działalności statutowej non-profit).</li>
+                            <li><strong>Dane szczególnych kategorii (jeśli wystąpią):</strong> co do zasady nie wymagamy podawania danych wrażliwych (np. o stanie zdrowia). Jeżeli beneficjent z własnej inicjatywy przekaże takie informacje w opisie swojej sytuacji życiowej, podstawą ich przetwarzania jest wyraźna zgoda (art. 9 ust. 2 lit. a RODO), którą można wycofać w dowolnym momencie.</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-bk-slate text-base">B. Kandydaci na wolontariuszy, wolontariusze i eksperci pro bono</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                            Dotyczy osób zgłaszających chęć społecznego zaangażowania w działania Fundacji (np. lektorów, prawników, ekonomistów, mentorów i studentów).
+                        </p>
+                        <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
+                            <li><strong>Cel:</strong> przeprowadzenie rekrutacji do wolontariatu, zawarcie i realizacja porozumienia o wolontariacie, organizacja pracy społecznej, ubezpieczenie oraz wystawienie zaświadczenia o odbytym wolontariacie.</li>
+                            <li><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. b RODO (zawarcie i wykonanie porozumienia z wolontariuszem) oraz art. 6 ust. 1 lit. c RODO (wypełnienie obowiązków prawnych wynikających z ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie).</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-bk-slate text-base">C. Osoby kontaktujące się z Fundacją oraz partnerzy instytucjonalni</h3>
+                        <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
+                            <li><strong>Cel:</strong> udzielenie odpowiedzi na zapytania przesłane przez formularz online, e-mail lub telefon, a także prowadzenie korespondencji z innymi NGO, samorządami i instytucjami publicznymi.</li>
+                            <li><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes Administratora polegający na obsłudze korespondencji i budowaniu partnerstw społecznych).</li>
+                        </ul>
+                    </div>
+
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+                        <h3 class="font-bold text-bk-slate text-base">D. Sprawozdawczość księgowa, podatkowa i darczyńcy (jeśli dotyczy)</h3>
+                        <ul class="list-disc pl-5 text-xs text-slate-700 space-y-1">
+                            <li><strong>Cel:</strong> prowadzenie ksiąg rachunkowych Fundacji, rozliczanie darowizn lub grantów oraz realizacja obowiązków sprawozdawczych wobec właściwego ministra i Krajowego Rejestru Sądowego.</li>
+                            <li><strong>Podstawa prawna:</strong> art. 6 ust. 1 lit. c RODO (obowiązek prawny wynikający m.in. z ustawy o fundacjach oraz ustawy o rachunkowości).</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. ZAKRES DANYCH -->
+            <section id="zakres-danych" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 03</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Zakres danych i dobrowolność ich podania</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    W formularzu zgłoszeniowym na stronie zbieramy jedynie podstawowe dane kontaktowe: <strong>imię i nazwisko (lub nazwę inicjatywy), numer telefonu lub adres e-mail, wybrany obszar programu statutowego oraz treść wiadomości</strong>. W przypadku zawarcia porozumienia o wolontariacie lub przystąpienia do sformalizowanego projektu szkoleniowego możemy poprosić o dodatkowe dane wymagane przepisami prawa (np. adres zamieszkania lub numer PESEL do celów ubezpieczeniowych wolontariusza).
+                </p>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Podanie danych osobowych jest <strong>dobrowolne</strong>, jednak niezbędne do udzielenia odpowiedzi na zgłoszenie, zakwalifikowania do bezpłatnego programu wsparcia lub zawarcia porozumienia o wolontariacie.
+                </p>
+            </section>
+
+            <!-- 4. ODBIORCY DANYCH -->
+            <section id="odbiorcy" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 04</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Odbiorcy danych i dostawcy usług technicznych</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Fundacja BK Capital nie sprzedaje ani nie udostępnia komercyjnie danych osobowych swoich beneficjentów i wolontariuszy. Dostęp do danych mają wyłącznie upoważnieni członkowie władz, współpracownicy oraz wolontariusze Fundacji zobowiązani do zachowania poufności.
+                </p>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    W niezbędnym zakresie dane mogą być powierzane podmiotom wspierającym nas technicznie i organizacyjnie:
+                </p>
+                <ul class="list-disc pl-5 text-xs sm:text-sm text-slate-600 space-y-2">
+                    <li><strong>Dostawca hostingu i poczty elektronicznej</strong> – w zakresie utrzymania strony internetowej oraz korespondencji e-mail.</li>
+                    <li><strong>Obsługa formularza kontaktowego (Formspree, Inc.)</strong> – zgłoszenia przesyłane przez formularz na stronie obsługiwane są technicznie za pośrednictwem usługi Formspree (USA). Ewentualne przekazywanie danych poza Europejski Obszar Gospodarczy (EOG) odbywa się w oparciu o mechanizmy zgodności przewidziane w rozdziale V RODO (w tym Standardowe Klauzule Umowne zatwierdzone przez Komisję Europejską lub program Data Privacy Framework). Jeśli nie chcesz korzystać z formularza zewnętrznego, możesz przesłać zgłoszenie bezpośrednio na nasz adres e-mail: <a href="mailto:kontakt@fundacjabkcapital.pl" class="text-bk-blue font-semibold underline">kontakt@fundacjabkcapital.pl</a>.</li>
+                    <li><strong>Biuro rachunkowe oraz organy publiczne</strong> – wyłącznie w przypadkach, gdy wynika to z przepisów prawa lub zasad rozliczania grantów publicznych.</li>
+                </ul>
+            </section>
+
+            <!-- 5. OKRES PRZECHOWYWANIA -->
+            <section id="okres-przechowywania" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 05</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Jak długo przechowujemy dane?</h2>
+                <ul class="list-disc pl-5 text-xs sm:text-sm text-slate-600 space-y-2 leading-relaxed">
+                    <li><strong>Korespondencja bieżąca i zapytania:</strong> przez czas niezbędny do udzielenia pełnej odpowiedzi i rozwiązania sprawy, a następnie maksymalnie do 12 miesięcy w celach archiwalnych i dowodowych.</li>
+                    <li><strong>Dane beneficjentów programów:</strong> przez okres trwania danego wsparcia lub cyklu warsztatowego, a po jego zakończeniu przez okres wymagany przepisami o sprawozdawczości fundacji lub warunkami danego projektu społecznego (zazwyczaj do czasu przedawnienia ewentualnych roszczeń lub kontroli sprawozdawczej, standardowo od 3 do 5 lat).</li>
+                    <li><strong>Dane wolontariuszy:</strong> przez okres obowiązywania porozumienia o wolontariacie oraz po jego zakończeniu przez okres wynikający z przepisów prawa podatkowego, ubezpieczeniowego i archiwalnego (co do zasady 5 lat licząc od końca roku kalendarzowego).</li>
+                    <li><strong>Dane przetwarzane na podstawie zgody:</strong> do momentu wycofania zgody przez osobę, której dane dotyczą.</li>
+                </ul>
+            </section>
+
+            <!-- 6. PRAWA OSÓB -->
+            <section id="prawa" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 06</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Twoje prawa związane z ochroną danych</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Każdemu beneficjentowi, wolontariuszowi oraz osobie kontaktującej się z Fundacją przysługuje prawo do:
+                </p>
+                <div class="grid sm:grid-cols-2 gap-3 text-xs text-slate-700">
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                        <strong class="text-bk-slate block mb-1">Prawo dostępu i kopii danych</strong>
+                        Uzyskania informacji o przetwarzanych przez Fundację danych oraz otrzymania ich kopii (art. 15 RODO).
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                        <strong class="text-bk-slate block mb-1">Prawo sprostowania</strong>
+                        Poprawienia nieprawidłowych lub uzupełnienia niekompletnych danych (art. 16 RODO).
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                        <strong class="text-bk-slate block mb-1">Prawo usunięcia danych („bycia zapomnianym”)</strong>
+                        Żądania usunięcia danych, gdy nie są już niezbędne do celów, dla których zostały zebrane (art. 17 RODO).
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                        <strong class="text-bk-slate block mb-1">Prawo ograniczenia i sprzeciwu</strong>
+                        Ograniczenia przetwarzania (art. 18 RODO) oraz wniesienia sprzeciwu wobec przetwarzania opartego na art. 6 ust. 1 lit. f RODO (art. 21 RODO).
+                    </div>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed pt-2">
+                    Jeżeli przetwarzanie odbywa się na podstawie zgody, masz prawo <strong>wycofać zgodę w dowolnym momencie</strong> bez wpływu na zgodność z prawem przetwarzania dokonanego przed jej cofnięciem. Przysługuje Ci również <strong>prawo wniesienia skargi do organu nadzorczego</strong> – Prezesa Urzędu Ochrony Danych Osobowych (PUODO), ul. Stawki 2, 00-193 Warszawa (<a href="https://uodo.gov.pl" target="_blank" rel="noopener noreferrer" class="text-bk-blue underline">uodo.gov.pl</a>).
+                </p>
+            </section>
+
+            <!-- 7. COOKIES, MAPA GOOGLE I PROFILOWANIE -->
+            <section id="cookies-i-narzedzia" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Sekcja 07</span>
+                <h2 class="font-sans text-2xl font-bold text-bk-slate">Pliki cookies, mapa Google i zautomatyzowane decyzje</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Strona internetowa Fundacji BK Capital zaprojektowana jest zgodnie z zasadą minimalizacji danych (<em>privacy by default</em>):
+                </p>
+                <ul class="list-disc pl-5 text-xs sm:text-sm text-slate-600 space-y-2 leading-relaxed">
+                    <li><strong>Brak śledzenia reklamowego i profilowania:</strong> Fundacja nie stosuje na stronie skryptów remarketingowych, pikseli reklamowych ani zautomatyzowanego podejmowania decyzji (w tym profilowania).</li>
+                    <li><strong>Opcjonalna Mapa Google:</strong> interaktywna mapa z lokalizacją siedziby w Krakowie jest domyślnie zablokowana i ładuje się dopiero po świadomym kliknięciu przycisku akceptacji przez użytkownika. Po załadowaniu mapy dostawca usługi (Google Ireland Limited / Google LLC) może przetwarzać adres IP i pliki cookies zgodnie ze swoją polityką prywatności.</li>
+                    <li>Szczegółowe zasady działania plików cookies opisuje odrębna <a href="polityka-cookies.html" class="text-bk-blue font-bold underline">Polityka Plików Cookies</a>.</li>
+                </ul>
+            </section>
+
+            <!-- BOKS POWROTU / KONTAKTU -->
+            <div class="p-8 rounded-3xl bg-bk-slate text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+                <div class="space-y-1">
+                    <span class="text-xs font-extrabold uppercase tracking-widest text-sky-300 block">Masz pytania dotyczące prywatności?</span>
+                    <h3 class="font-sans text-xl font-bold">Napisz bezpośrednio do Fundacji BK Capital</h3>
+                    <p class="text-xs text-slate-300">Odpowiadamy na wnioski beneficjentów i wolontariuszy bez zbędnej zwłoki.</p>
+                </div>
+                <div class="flex flex-wrap gap-3 shrink-0">
+                    <a href="mailto:kontakt@fundacjabkcapital.pl" class="px-5 py-3 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-extrabold text-xs uppercase tracking-wider transition-colors">
+                        kontakt@fundacjabkcapital.pl
+                    </a>
+                    <a href="index.html" class="px-5 py-3 rounded-xl border border-slate-600 hover:bg-slate-800 text-white font-bold text-xs uppercase tracking-wider transition-colors">
+                        Powrót na stronę główną
+                    </a>
+                </div>
             </div>
 
         </div>
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-white border-t border-slate-200 py-8 text-xs text-slate-600">
-        <div class="max-w-7xl mx-auto px-6 text-center space-y-2">
-            <p class="font-sans font-bold text-bk-slate text-sm">Fundacja BK Capital</p>
-            <p>ul. Celna 13/17, 30-507 Kraków &bull; KRS: 0000861638 &bull; NIP: 6793206112 &bull; REGON: 387222545</p><a class="text-blue-800 underline" href="polityka-cookies.html">Polityka plików cookies</a>
+    <footer class="bg-white border-t border-slate-200 py-10 text-xs text-slate-600">
+        <div class="max-w-7xl mx-auto px-6 space-y-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-slate-200 pb-6">
+                <div class="flex items-center gap-3">
+                    <img src="logo.jpg" alt="Fundacja BK Capital Logo" class="h-8 w-auto object-contain">
+                    <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Organizacja Non-Profit</span>
+                </div>
+                <div class="flex flex-wrap justify-center gap-6 font-semibold">
+                    <a href="index.html" class="hover:text-bk-blue transition-colors">Strona Główna</a>
+                    <a href="statut-fundacja-bk-capital.pdf" target="_blank" rel="noopener" class="hover:text-bk-blue transition-colors">Statut Fundacji (PDF)</a>
+                    <a href="polityka-prywatnosci.html" class="text-bk-blue font-bold">Polityka Prywatności i RODO</a>
+                    <a href="polityka-cookies.html" class="hover:text-bk-blue transition-colors">Polityka Cookies</a>
+                </div>
+            </div>
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-2 text-slate-500">
+                <p>&copy; 2026 Fundacja BK Capital – Organizacja Pozarządowa Non-Profit. Wszystkie prawa zastrzeżone.</p>
+                <p>KRS: <span class="krs-value">0000861638</span> &bull; NIP: <span class="krs-value">6793206112</span> &bull; REGON: <span class="krs-value">387222545</span></p>
+            </div>
         </div>
     </footer>
 
