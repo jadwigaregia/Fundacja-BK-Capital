@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fundacja BK Capital | Doradztwo gospodarcze i restrukturyzacja</title>
-    <meta name="description" content="Fundacja BK Capital wspiera przedsiębiorstwa w doradztwie gospodarczym, transgranicznej migracji pracowników i restrukturyzacji. KRS: 0000861638.">
+    <title>Fundacja BK Capital | Integracja społeczna, edukacja ekonomiczna i wsparcie non-profit</title>
+    <meta name="description" content="Fundacja BK Capital (organizacja non-profit, KRS: 0000861638) działa na rzecz aktywizacji zawodowej, integracji cudzoziemców oraz bezpłatnej edukacji ekonomicznej i prawnej.">
     <meta name="robots" content="index, follow">
 
     <!-- Ikona strony w zakładce i wynikach wyszukiwania Google (Favicon) -->
@@ -89,10 +89,13 @@
             <div class="flex flex-wrap items-center justify-center md:justify-start gap-4">
                 <span class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 font-bold text-sky-300 uppercase tracking-normal sm:tracking-widest text-[9px] sm:text-[10px]">
                     <span class="w-2 h-2 rounded-full bg-sky-300 animate-pulse" aria-hidden="true"></span>
-                    <span>KRS: <span class="krs-value">0000861638</span></span><span aria-hidden="true">&bull;</span><span>NIP: <span class="krs-value">6793206112</span></span><span aria-hidden="true">&bull;</span><span>REGON: <span class="krs-value">387222545</span></span>
+                    <span>ORGANIZACJA NON-PROFIT</span><span aria-hidden="true">&bull;</span><span>KRS: <span class="krs-value">0000861638</span></span><span aria-hidden="true">&bull;</span><span>NIP: <span class="krs-value">6793206112</span></span><span aria-hidden="true">&bull;</span><span>REGON: <span class="krs-value">387222545</span></span>
                 </span>
                 <span class="hidden lg:inline text-slate-600">|</span>
                 <span class="hidden lg:inline text-slate-300">Siedziba: <strong class="text-white">ul. Celna 13/17, Kraków</strong></span>
+            </div>
+            <div class="hidden md:flex items-center gap-3 text-[10px] text-slate-300 font-semibold">
+                <a href="#about-en" class="hover:text-sky-300 transition-colors">🇬🇧 English Summary</a>
             </div>
         </div>
     </div>
@@ -108,18 +111,19 @@
 
             <!-- MENU DESKTOP -->
             <nav class="hidden xl:flex items-center gap-5 text-[11px] xl:text-xs font-bold uppercase tracking-wider text-slate-700">
-                <a href="#o-nas" class="hover:text-bk-blue transition-colors">O Instytucji</a>
-                <a href="#misja" class="hover:text-bk-blue transition-colors">Wartości</a>
-                <a href="#sektory" class="hover:text-bk-blue transition-colors">Sektory Działalności</a>
-                
-                <a href="#baza-wiedzy" class="hover:text-bk-blue transition-colors">Aktualności & SEO</a>
+                <a href="#o-nas" class="hover:text-bk-blue transition-colors">Nasza Misja</a>
+                <a href="#dzialania" class="hover:text-bk-blue transition-colors">Programy Statutowe</a>
+                <a href="#beneficjenci" class="hover:text-bk-blue transition-colors">Dla Beneficjentów</a>
+                <a href="#wolontariat" class="hover:text-bk-blue transition-colors">Wolontariat</a>
+                <a href="#transparentnosc" class="hover:text-bk-blue transition-colors">Transparentność</a>
                 <a href="#wladze" class="hover:text-bk-blue transition-colors">Zarząd</a>
                 <a href="#kontakt" class="hover:text-bk-blue transition-colors">Kontakt</a>
-                <a href="#faq" class="hover:text-bk-blue transition-colors">FAQ</a>
             </nav>
 
             <div class="flex items-center gap-2">
-                <button onclick="openModal('top-contact-modal')" class="px-3 sm:px-5 py-2.5 rounded-xl navy-gradient-bg text-white font-extrabold text-[10px] sm:text-xs uppercase tracking-wider hover:brightness-110 transition-all shadow-md shadow-blue-900/15 whitespace-nowrap"><span class="sm:hidden">Kontakt</span><span class="hidden sm:inline">Szybki kontakt</span></button>
+                <a href="#kontakt" onclick="selectProgram('Wniosek o bezpłatne wsparcie (Beneficjent)')" class="px-3 sm:px-5 py-2.5 rounded-xl navy-gradient-bg text-white font-extrabold text-[10px] sm:text-xs uppercase tracking-wider hover:brightness-110 transition-all shadow-md shadow-blue-900/15 whitespace-nowrap">
+                    <span class="sm:hidden">Wsparcie</span><span class="hidden sm:inline">Skorzystaj ze wsparcia</span>
+                </a>
                 <button id="mobile-menu-button" type="button" onclick="toggleMobileMenu()" class="xl:hidden w-11 h-11 rounded-xl border border-slate-300 text-bk-slate flex items-center justify-center hover:bg-slate-100" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
                 </button>
@@ -127,14 +131,14 @@
         </div>
         <nav id="mobile-menu" class="hidden xl:hidden border-t border-slate-200 bg-white px-4 py-3 shadow-lg" aria-label="Menu mobilne">
             <div class="max-w-7xl mx-auto grid grid-cols-2 gap-1 text-xs font-bold uppercase tracking-wide text-slate-700">
-                <a onclick="closeMobileMenu()" href="#o-nas" class="rounded-lg p-3 hover:bg-blue-50">O fundacji</a>
-                <a onclick="closeMobileMenu()" href="#misja" class="rounded-lg p-3 hover:bg-blue-50">Wartości</a>
-                <a onclick="closeMobileMenu()" href="#sektory" class="rounded-lg p-3 hover:bg-blue-50">Usługi</a>
+                <a onclick="closeMobileMenu()" href="#o-nas" class="rounded-lg p-3 hover:bg-blue-50">Nasza Misja</a>
+                <a onclick="closeMobileMenu()" href="#dzialania" class="rounded-lg p-3 hover:bg-blue-50">Programy Statutowe</a>
+                <a onclick="closeMobileMenu()" href="#beneficjenci" class="rounded-lg p-3 hover:bg-blue-50">Dla Beneficjentów</a>
+                <a onclick="closeMobileMenu()" href="#wolontariat" class="rounded-lg p-3 hover:bg-blue-50">Wolontariat</a>
+                <a onclick="closeMobileMenu()" href="#transparentnosc" class="rounded-lg p-3 hover:bg-blue-50">Dokumenty / PDF</a>
                 <a onclick="closeMobileMenu()" href="#wladze" class="rounded-lg p-3 hover:bg-blue-50">Zarząd</a>
-                <a onclick="closeMobileMenu()" href="#baza-wiedzy" class="rounded-lg p-3 hover:bg-blue-50">Aktualności</a>
                 <a onclick="closeMobileMenu()" href="#kontakt" class="rounded-lg p-3 hover:bg-blue-50">Kontakt</a>
-                <a onclick="closeMobileMenu()" href="#faq" class="rounded-lg p-3 hover:bg-blue-50">FAQ</a>
-                <a href="polityka-prywatnosci.html" class="rounded-lg p-3 hover:bg-blue-50">RODO</a>
+                <a onclick="closeMobileMenu()" href="#about-en" class="rounded-lg p-3 hover:bg-blue-50">English (NGO Info)</a>
             </div>
         </nav>
     </header>
@@ -148,38 +152,40 @@
                     
                     <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
                         <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-200 text-bk-blue text-xs font-bold uppercase tracking-widest">
-                            🏛️ Działalność Statutowa &bull; Rejestracja Państwowa
+                            🏛️ Organizacja Pozarządowa Non-Profit &bull; Działalność Pożytku Publicznego
                         </div>
 
                         <h1 class="font-sans text-4xl sm:text-6xl font-extrabold text-bk-slate leading-[1.12] tracking-tight">
-                            Doradztwo gospodarcze, mobilność pracowników i restrukturyzacja przedsiębiorstw. <br>
-                            <span class="navy-gradient-text">Fundacja BK Capital Kraków.</span>
+                            Wspieramy integrację, edukację i stabilność zawodową. <br>
+                            <span class="navy-gradient-text">Fundacja BK Capital.</span>
                         </h1>
 
                         <p class="text-slate-600 text-base sm:text-lg font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                            Fundacja BK Capital wspiera organizacje w rozwoju działalności, planowaniu transgranicznej migracji pracowników oraz przeprowadzaniu procesów restrukturyzacyjnych. Łączymy doświadczenie zarządcze z praktycznym podejściem do wyzwań przedsiębiorstw.
+                            Fundacja BK Capital działa na rzecz aktywizacji zawodowej, integracji cudzoziemców oraz bezpłatnej edukacji ekonomicznej. Pomagamy ludziom i lokalnym inicjatywom odnaleźć się w zmieniającej się rzeczywistości gospodarczej.
                         </p>
 
                         <div class="pt-2 flex flex-wrap gap-4 justify-center lg:justify-start">
-                            <a href="#sektory" class="px-8 py-4 rounded-xl navy-gradient-bg text-white font-extrabold text-xs uppercase tracking-widest shadow-lg shadow-blue-900/15 hover:brightness-110 transition-all">
-                                Poznaj Sektory Działalności
+                            <a href="#beneficjenci" class="px-7 py-4 rounded-xl navy-gradient-bg text-white font-extrabold text-xs uppercase tracking-widest shadow-lg shadow-blue-900/15 hover:brightness-110 transition-all">
+                                Skorzystaj z bezpłatnego wsparcia
                             </a>
-                            
+                            <a href="#wolontariat" class="px-7 py-4 rounded-xl bg-white border border-slate-300 text-bk-slate font-extrabold text-xs uppercase tracking-widest hover:bg-slate-50 transition-all">
+                                Dołącz do wolontariatu
+                            </a>
                         </div>
 
                         <!-- LICZNIKI REJESTROWE -->
                         <div class="pt-8 grid grid-cols-3 gap-2 sm:gap-6 border-t border-slate-200 max-w-lg mx-auto lg:mx-0 text-center lg:text-left">
                             <div>
-                                <span class="stat-value">2020</span>
-                                <span class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Rok Rejestracji</span>
+                                <span class="stat-value">Non-Profit</span>
+                                <span class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Formula działania</span>
                             </div>
                             <div>
                                 <span class="stat-value krs-value">0000861638</span>
                                 <span class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Rejestr KRS</span>
                             </div>
                             <div>
-                                <span class="stat-value">100%</span>
-                                <span class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Transparencji</span>
+                                <span class="stat-value">0 zł</span>
+                                <span class="block text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Koszt dla beneficjentów</span>
                             </div>
                         </div>
                     </div>
@@ -189,11 +195,11 @@
                         <div class="relative">
                             <div class="relative luxury-card-light p-3 rounded-3xl overflow-hidden shadow-2xl">
                                 <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" 
-                                     alt="Warsztaty i konsultacje w Krakowie" 
+                                     alt="Bezpłatne warsztaty edukacyjne i integracyjne Fundacji BK Capital w Krakowie" 
                                      class="rounded-2xl object-cover w-full h-[420px]">
                                 <div class="absolute bottom-6 left-6 right-6 p-5 rounded-2xl bg-white/95 border border-slate-200 backdrop-blur-md shadow-lg">
-                                    <span class="text-xs font-extrabold text-bk-blue uppercase tracking-widest block">Centrum Operacyjne Kraków</span>
-                                    <p class="text-xs text-slate-600 mt-1 leading-relaxed">Siedziba przy ul. Celnej 13/17 obsługuje inicjatywy na terenie Krakowa oraz całej Małopolski.</p>
+                                    <span class="text-xs font-extrabold text-bk-blue uppercase tracking-widest block">Centrum Wsparcia Społecznego – Kraków</span>
+                                    <p class="text-xs text-slate-600 mt-1 leading-relaxed">Siedziba przy ul. Celnej 13/17 realizuje otwarte programy edukacyjne i integracyjne dla mieszkańców Krakowa oraz Małopolski.</p>
                                 </div>
                             </div>
                         </div>
@@ -203,37 +209,43 @@
             </div>
         </section>
 
-        <!-- O INSTYTUCJI -->
+        <!-- NASZA MISJA I O FUNDACJI -->
         <section id="o-nas" class="max-w-7xl mx-auto px-6">
             <div class="luxury-card-light p-8 sm:p-16 rounded-3xl relative overflow-hidden">
                 <div class="grid lg:grid-cols-12 gap-12 items-center">
                     
                     <div class="lg:col-span-7 space-y-6">
-                        <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">O Naszej Fundacji</span>
+                        <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Nasza Misja Społeczna</span>
                         <h2 class="font-sans text-3xl sm:text-4xl font-bold text-bk-slate leading-tight">
-                            Świadome budowanie bezpiecznego otoczenia społeczno-gospodarczego.
+                            Przeciwdziałamy wykluczeniu społecznemu i zawodowemu poprzez edukację oraz integrację.
                         </h2>
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                            Fundacja BK Capital działa na rzecz rozwoju przedsiębiorczości i wspiera organizacje w odpowiadaniu na zmiany rynkowe. Wykorzystujemy doświadczenie w zarządzaniu, rozwoju biznesu i transformacji przedsiębiorstw.
+                            Fundacja BK Capital to organizacja non-profit działająca na rzecz dobra publicznego. Naszą misją jest przeciwdziałanie wykluczeniu społecznemu i zawodowemu poprzez edukację, bezpłatne wsparcie merytoryczne oraz działania integracyjne.
                         </p>
                         <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                            Wspieramy przedsiębiorstwa w podejmowaniu decyzji strategicznych, organizacji procesów związanych z transgraniczną migracją pracowników oraz w przygotowaniu i realizacji zmian restrukturyzacyjnych.
+                            Pomagamy cudzoziemcom w adaptacji w Polsce, prowadzimy inicjatywy edukacyjne z zakresu prawa i ekonomii oraz wspieramy lokalne podmioty w sytuacjach kryzysowych. Wszystkie środki pozyskiwane przez Fundację przeznaczane są wyłącznie na realizację celów statutowych.
                         </p>
+
+                        <!-- WYRAŹNA DEKLARACJA NON-PROFIT -->
+                        <div class="p-5 rounded-2xl bg-blue-50/80 border border-blue-200 text-bk-slate text-xs sm:text-sm font-semibold leading-relaxed">
+                            🛡️ <strong>Deklaracja Non-Profit:</strong> Fundacja BK Capital nie działa dla zysku – nasze programy kierowane do beneficjentów są bezpłatne lub realizowane wyłącznie w formule non-profit na rzecz dobra wspólnego.
+                        </div>
+
                         <div class="pt-2 grid sm:grid-cols-2 gap-4 text-xs font-semibold text-slate-700">
                             <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200">
-                                <span class="text-bk-blue text-base">✓</span> Pełna jawność i formalizm prawny
+                                <span class="text-bk-blue text-base">✓</span> Bezpłatna pomoc dla beneficjentów
                             </div>
                             <div class="flex items-center gap-2.5 p-3 rounded-xl bg-slate-50 border border-slate-200">
-                                <span class="text-bk-blue text-base">✓</span> Bezpłatne projekty edukacyjne
+                                <span class="text-bk-blue text-base">✓</span> Otwarte programy edukacyjne i adaptacyjne
                             </div>
                         </div>
                     </div>
 
                     <div class="lg:col-span-5 space-y-4">
                         <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
-                            <span class="text-xs uppercase font-extrabold text-bk-blue tracking-wider block">Nazwa Pełna</span>
+                            <span class="text-xs uppercase font-extrabold text-bk-blue tracking-wider block">Status Prawny</span>
                             <p class="text-bk-slate font-bold text-base">FUNDACJA BK CAPITAL</p>
-                            <p class="text-slate-500 text-xs">Forma prawna: Fundacja (NGO)</p>
+                            <p class="text-slate-500 text-xs">Organizacja pozarządowa (NGO) działająca non-profit</p>
                         </div>
                         <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-1">
                             <span class="text-xs uppercase font-extrabold text-bk-blue tracking-wider block">Lokalizacja Siedziby</span>
@@ -251,54 +263,116 @@
             </div>
         </section>
 
-        <!-- WŁADZE I TRANSPARENTNOŚĆ -->
-        <section id="wladze" class="max-w-7xl mx-auto px-6 space-y-8">
-            <div class="text-center max-w-3xl mx-auto space-y-3">
-                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Niezależność i Przejrzystość</span>
-                <h2 class="font-sans text-3xl sm:text-4xl font-bold text-bk-slate">Władze i Zarząd Fundacji</h2>
-                <p class="text-slate-600 text-xs sm:text-sm">
-                    Działamy w oparciu o jawne struktury organizacyjne zgodne z przepisami ustawy z dnia 6 kwietnia 1984 r. o fundacjach:
-                </p>
+        <!-- NASZE DZIAŁANIA / PROGRAMY STATUTOWE -->
+        <section id="dzialania" class="max-w-7xl mx-auto px-6 space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Obszary Działań Pożytku Publicznego</span>
+                <h2 class="font-sans text-3xl sm:text-5xl font-bold text-bk-slate">Nasze Programy Statutowe</h2>
+                <p class="text-slate-600 text-sm">Realizujemy bezpłatne inicjatywy społeczne wspierające osoby zagrożone wykluczeniem, migrantów oraz lokalną społeczność.</p>
             </div>
 
-            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
-                <article class="luxury-card-light lg:col-span-8 p-6 sm:p-8 rounded-3xl">
-                    <div class="grid sm:grid-cols-5 gap-6 items-center">
-                        <div class="sm:col-span-2 flex justify-center"><img src="prezes-bartosz-kaczmarczyk.jpg" alt="Bartosz Kaczmarczyk, prezes zarządu Fundacji BK Capital" class="w-full max-w-[280px] sm:max-w-none h-auto max-h-[420px] object-contain object-center rounded-2xl bg-slate-900 shadow-md"></div>
-Total output lines: 1
-
-                        <div class="sm:col-span-3 space-y-4">
-                            <div><h3 class="font-sans text-2xl font-bold text-bk-slate">Bartosz Kaczmarczyk</h3><p class="text-bk-blue text-xs font-semibold uppercase tracking-wider mt-1">Prezes Zarządu Fundacji BK Capital</p></div>
-                            <p class="text-slate-600 text-sm leading-relaxed">Menedżer i doradca z ponad 30-letnim doświadczeniem w zarządzaniu przedsiębiorstwami, projektami i zespołami w Europie, Azji, Afryce oraz obu Amerykach. Doświadczenie zdobywał w ponad 50 krajach, realizując projekty w ponad 40 jurysdykcjach.</p>
-                            <p class="text-slate-600 text-sm leading-relaxed">Specjalizuje się w strategii, restrukturyzacji, optymalizacji operacyjnej, fuzjach i przejęciach oraz ekspansji międzynarodowej. Założyciel BK Capital; zrealizował ponad 100 projektów dla firm prywatnych, inwestorów i instytucji publicznych.</p>
-                            <p class="text-slate-600 text-sm leading-relaxed">W latach 2016–2019 przewodniczył radzie nadzorczej spółki notowanej na GPW, a w latach 2009–2011 był prezesem zarządu spółki notowanej na londyńskim rynku AIM.</p>
-                        </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="luxury-card-light p-8 rounded-3xl flex flex-col justify-between gap-6">
+                    <div class="space-y-4">
+                        <span class="w-12 h-12 rounded-xl navy-gradient-bg text-white flex items-center justify-center font-bold text-lg">01</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2.5 py-1 rounded-md inline-block">Integracja społeczna i zawodowa</span>
+                        <h3 class="font-sans text-xl font-bold text-bk-slate">Integracja i wsparcie cudzoziemców</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Bezpłatne kursy języka polskiego, warsztaty z podstaw prawa pracy oraz pomoc w adaptacji społecznej i zawodowej dla osób przyjeżdżających do Polski.
+                        </p>
                     </div>
+                    <a href="#kontakt" onclick="selectProgram('Program: Integracja i wsparcie cudzoziemców')" class="text-xs font-extrabold text-bk-blue uppercase tracking-wider hover:underline">Zgłoś udział w programie &rarr;</a>
                 </article>
-                <article class="luxury-card-light lg:col-span-4 p-8 rounded-3xl bg-slate-900 text-white space-y-4">
-                    <span class="text-xs font-extrabold uppercase tracking-widest text-sky-300">Przejrzystość Finansowa</span>
-                    <h3 class="font-sans text-xl font-bold text-white">Sprawozdawczość i Rejestry</h3>
-                    <p class="text-slate-300 text-xs leading-relaxed">Fundacja BK Capital realizuje obowiązki sprawozdawcze i publikuje jawne informacje o prowadzonej działalności statutowej w Krajowym Rejestrze Sądowym.</p>
-                    <button onclick="openModal('statut-modal')" class="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-sky-300 font-bold text-xs rounded-xl border border-blue-500/30 transition-all">Pobierz / Zobacz Dokumentację Statutową</button>
+
+                <article class="luxury-card-light p-8 rounded-3xl flex flex-col justify-between gap-6">
+                    <div class="space-y-4">
+                        <span class="w-12 h-12 rounded-xl navy-gradient-bg text-white flex items-center justify-center font-bold text-lg">02</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2.5 py-1 rounded-md inline-block">Edukacja obywatelska</span>
+                        <h3 class="font-sans text-xl font-bold text-bk-slate">Edukacja ekonomiczna i prawna</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Otwarte szkolenia, webinary i materiały edukacyjne pomagające zrozumieć przepisy, unikać zadłużenia i bezpiecznie funkcjonować na rynku pracy.
+                        </p>
+                    </div>
+                    <a href="#kontakt" onclick="selectProgram('Program: Edukacja ekonomiczna i prawna')" class="text-xs font-extrabold text-bk-blue uppercase tracking-wider hover:underline">Zapisz się na warsztaty &rarr;</a>
                 </article>
+
+                <article class="luxury-card-light p-8 rounded-3xl flex flex-col justify-between gap-6">
+                    <div class="space-y-4">
+                        <span class="w-12 h-12 rounded-xl navy-gradient-bg text-white flex items-center justify-center font-bold text-lg">03</span>
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2.5 py-1 rounded-md inline-block">Przeciwdziałanie wykluczeniu</span>
+                        <h3 class="font-sans text-xl font-bold text-bk-slate">Wsparcie w kryzysie i ochrona miejsc pracy</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Bezpłatne konsultacje i programy pomocowe dla małych lokalnych inicjatyw społecznych oraz osób zagrożonych utratą źródła utrzymania.
+                        </p>
+                    </div>
+                    <a href="#kontakt" onclick="selectProgram('Program: Wsparcie w kryzysie i ochrona miejsc pracy')" class="text-xs font-extrabold text-bk-blue uppercase tracking-wider hover:underline">Poproś o bezpłatną pomoc &rarr;</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- DLA BENEFICJENTÓW ORAZ WOLONTARIAT -->
+        <section id="beneficjenci" class="max-w-7xl mx-auto px-6 space-y-8">
+            <div class="grid lg:grid-cols-2 gap-8">
+                
+                <!-- KARTA DLA BENEFICJENTÓW -->
+                <div class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-6 border-t-4 border-t-bk-blue">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 text-bk-blue text-xs font-bold uppercase tracking-wider">
+                        🤝 Dla Beneficjentów
+                    </div>
+                    <h2 class="font-sans text-2xl sm:text-3xl font-bold text-bk-slate">Kto i jak może skorzystać z bezpłatnej pomocy?</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Nasze działania kierujemy do osób fizycznych, migrantów, osób poszukujących stabilizacji zawodowej, młodzieży oraz lokalnych inicjatyw społecznych, które nie mają środków na komercyjną pomoc prawną czy ekonomiczną.
+                    </p>
+                    <ul class="space-y-3 text-xs sm:text-sm text-slate-700">
+                        <li class="flex items-start gap-2.5"><span class="text-bk-blue font-bold">1.</span> <span><strong>Cudzoziemcy i migranci:</strong> bezpłatna pomoc w zrozumieniu przepisów zatrudnienia, legalizacji pobytu i nauce języka polskiego.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="text-bk-blue font-bold">2.</span> <span><strong>Osoby w trudnej sytuacji zawodowej:</strong> wsparcie doradcze, prewencja zadłużenia i aktywizacja na rynku pracy.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="text-bk-blue font-bold">3.</span> <span><strong>Organizacje i inicjatywy lokalne:</strong> wsparcie merytoryczne pro bono w sytuacjach kryzysowych.</span></li>
+                    </ul>
+                    <div class="pt-2">
+                        <a href="#kontakt" onclick="selectProgram('Wniosek o bezpłatne wsparcie (Beneficjent)')" class="inline-block px-6 py-3.5 rounded-xl navy-gradient-bg text-white font-extrabold text-xs uppercase tracking-wider shadow-md hover:brightness-110 transition-all">
+                            Wypełnij formularz dla beneficjenta
+                        </a>
+                    </div>
+                </div>
+
+                <!-- KARTA WOLONTARIAT I WSPÓŁPRACA SPOŁECZNA -->
+                <div id="wolontariat" class="luxury-card-light p-8 sm:p-10 rounded-3xl space-y-6 bg-slate-900 text-white">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 text-sky-300 text-xs font-bold uppercase tracking-wider">
+                        💙 Wolontariat i Dobro Wspólne
+                    </div>
+                    <h2 class="font-sans text-2xl sm:text-3xl font-bold text-white">Dołącz do wolontariatu lub wesprzyj nasze działania</h2>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Siłą Fundacji BK Capital są ludzie dzielący się swoją wiedzą i czasem pro bono. Zapraszamy do współpracy prawników, ekonomistów, lektorów języka polskiego, studentów oraz wszystkie osoby chcące wspierać integrację społeczną.
+                    </p>
+                    <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+                        <li class="flex items-start gap-2.5"><span class="text-sky-300 font-bold">✓</span> <span>Prowadzenie otwartych warsztatów edukacyjnych i konwersacji językowych.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="text-sky-300 font-bold">✓</span> <span>Mentoring pro bono dla osób zagrożonych wykluczeniem zawodowym.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="text-sky-300 font-bold">✓</span> <span>Partnerstwa społeczne z innymi NGO, samorządami i instytucjami edukacyjnymi.</span></li>
+                    </ul>
+                    <div class="pt-2 flex flex-wrap gap-3">
+                        <a href="#kontakt" onclick="selectProgram('Zgłoszenie do wolontariatu / współpracy pro bono')" class="inline-block px-6 py-3.5 rounded-xl bg-sky-400 hover:bg-sky-300 text-slate-950 font-extrabold text-xs uppercase tracking-wider transition-all">
+                            Zostań wolontariuszem
+                        </a>
+                    </div>
+                </div>
+
             </div>
         </section>
 
         <!-- WARTOŚCI I ZASADY -->
         <section id="misja" class="max-w-7xl mx-auto px-6 space-y-12">
             <div class="text-center max-w-3xl mx-auto space-y-4">
-                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Fundament Działania</span>
-                <h2 class="font-sans text-3xl sm:text-5xl font-bold text-bk-slate">Zasady i Wartości Instytucjonalne</h2>
-                <p class="text-slate-600 text-sm">Praca naszej organizacji opiera się na czterech podstawowych filarach etycznych:</p>
+                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Fundament Etyczny NGO</span>
+                <h2 class="font-sans text-3xl sm:text-5xl font-bold text-bk-slate">Wartości Naszej Fundacji</h2>
+                <p class="text-slate-600 text-sm">Wszystkie programy społeczne Fundacji BK Capital opierają się na czterech filarach:</p>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
                 <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4 hover:border-sky-400 transition-colors">
                     <span class="text-3xl block">🛡️</span>
                     <h3 class="font-sans text-lg font-bold text-bk-slate">Transparentność</h3>
                     <p class="text-slate-600 text-xs leading-relaxed">
-                        Prowadzimy jawną dokumentację statutową i rejestrową, opierając działalność na przepisach polskiego prawa.
+                        Prowadzimy jawną dokumentację statutową i sprawozdawczą, przeznaczając 100% zasobów na cele społeczne.
                     </p>
                 </div>
 
@@ -306,54 +380,110 @@ Total output lines: 1
                     <span class="text-3xl block">🤝</span>
                     <h3 class="font-sans text-lg font-bold text-bk-slate">Równość i Integracja</h3>
                     <p class="text-slate-600 text-xs leading-relaxed">
-                        Tworzymy bezstronne warunki do adaptacji społecznej dla obcokrajowców i grup zagrożonych wykluczeniem.
+                        Tworzymy otwarte, wolne od dyskryminacji warunki adaptacji dla cudzoziemców i grup wrażliwych społecznie.
                     </p>
                 </div>
 
                 <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4 hover:border-sky-400 transition-colors">
                     <span class="text-3xl block">💡</span>
-                    <h3 class="font-sans text-lg font-bold text-bk-slate">Rozwój i Edukacja</h3>
+                    <h3 class="font-sans text-lg font-bold text-bk-slate">Powszechna Edukacja</h3>
                     <p class="text-slate-600 text-xs leading-relaxed">
-                        Udostępniamy warsztaty podnoszące kwalifikacje rynkowe oraz bezpłatne kursy językowe.
+                        Wierzymy, że bezpłatny dostęp do wiedzy prawnej i ekonomicznej chroni obywateli przed wykluczeniem.
                     </p>
                 </div>
 
                 <div class="p-8 rounded-3xl bg-white border border-slate-200 shadow-sm space-y-4 hover:border-sky-400 transition-colors">
                     <span class="text-3xl block">🏛️</span>
-                    <h3 class="font-sans text-lg font-bold text-bk-slate">Odpowiedzialność</h3>
+                    <h3 class="font-sans text-lg font-bold text-bk-slate">Solidarność Społeczna</h3>
                     <p class="text-slate-600 text-xs leading-relaxed">
-                        Dbamy o najwyższe standardy obsługi interesariuszy, budując długofalowe zaufanie społeczne.
+                        Wspieramy osoby i lokalne podmioty społeczne znajdujące się w kryzysie, pomagając chronić miejsca pracy.
                     </p>
                 </div>
-
             </div>
         </section>
 
-        <!-- SEKTORY DZIAŁALNOŚCI STATUTOWEJ -->
-                <section id="sektory" class="max-w-7xl mx-auto px-6 space-y-12">
-            <div class="text-center max-w-3xl mx-auto space-y-4">
-                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Nasze kompetencje</span>
-                <h2 class="font-sans text-3xl sm:text-5xl font-bold text-bk-slate">Wsparcie dla przedsiębiorstw</h2>
-                <p class="text-slate-600 text-sm">Doradztwo dopasowane do wyzwań związanych z rozwojem, zmianą i działalnością międzynarodową.</p>
+        <!-- WŁADZE I TRANSPARENTNOŚĆ / DOKUMENTY -->
+        <section id="wladze" class="max-w-7xl mx-auto px-6 space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Nadzór i Jawność</span>
+                <h2 class="font-sans text-3xl sm:text-4xl font-bold text-bk-slate">Zarząd oraz Dokumenty Publiczne</h2>
+                <p class="text-slate-600 text-xs sm:text-sm">
+                    Działamy w oparciu o jawne struktury organizacyjne zgodne z przepisami ustawy z dnia 6 kwietnia 1984 r. o fundacjach.
+                </p>
             </div>
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <article class="luxury-card-light p-8 rounded-3xl flex flex-col gap-5"><span class="w-12 h-12 rounded-xl navy-gradient-bg text-white flex items-center justify-center font-bold text-lg">01</span><h3 class="font-sans text-xl font-bold text-bk-slate">Doradztwo gospodarcze</h3><p class="text-slate-600 text-sm leading-relaxed">Pomagamy analizować sytuację firmy, wyznaczać kierunki rozwoju i usprawniać działanie organizacji. Wspieramy zarządy w planowaniu strategii, projektów i zmian operacyjnych.</p></article>
-                <article class="luxury-card-light p-8 rounded-3xl flex flex-col gap-5"><span class="w-12 h-12 rounded-xl navy-gradient-bg text-white flex items-center justify-center font-bold text-lg">02</span><h3 class="font-sans text-xl font-bold text-bk-slate">Doradztwo w zakresie transgranicznej migracji pracowników</h3><p class="text-slate-600 text-sm leading-relaxed">Doradzamy w planowaniu i organizacji procesów związanych z międzynarodową mobilnością kadr. Pomagamy określić potrzeby, przygotować współpracę stron i zaplanować wsparcie pracowników w adaptacji.</p></article>
-                <article class="luxury-card-light p-8 rounded-3xl flex flex-col gap-5"><span class="w-12 h-12 rounded-xl navy-gradient-bg text-white flex items-center justify-center font-bold text-lg">03</span><h3 class="font-sans text-xl font-bold text-bk-slate">Restrukturyzacja przedsiębiorstw</h3><p class="text-slate-600 text-sm leading-relaxed">Wspieramy diagnozę wyzwań firmy, projektowanie zmian organizacyjnych i operacyjnych oraz wdrażanie działań ukierunkowanych na poprawę efektywności i trwały rozwój.</p></article>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+                <!-- PREZES ZARZĄDU -->
+                <article class="luxury-card-light lg:col-span-7 p-6 sm:p-8 rounded-3xl">
+                    <div class="grid sm:grid-cols-5 gap-6 items-center">
+                        <div class="sm:col-span-2 flex justify-center">
+                            <img src="prezes-bartosz-kaczmarczyk.jpg" alt="Bartosz Kaczmarczyk, Prezes Zarządu Fundacji BK Capital" class="w-full max-w-[260px] sm:max-w-none h-auto max-h-[380px] object-contain object-center rounded-2xl bg-slate-900 shadow-md">
+                        </div>
+                        <div class="sm:col-span-3 space-y-4">
+                            <div>
+                                <h3 class="font-sans text-2xl font-bold text-bk-slate">Bartosz Kaczmarczyk</h3>
+                                <p class="text-bk-blue text-xs font-semibold uppercase tracking-wider mt-1">Prezes Zarządu Fundacji &bull; Fundator</p>
+                            </div>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                Inicjator działań społecznych i edukacyjnych Fundacji BK Capital. Posiada ponad 30-letnie międzynarodowe doświadczenie w zarządzaniu organizacjami i projektami rozwojowymi w ponad 50 krajach, które obecnie wykorzystuje pro bono na rzecz rozwoju społeczeństwa obywatelskiego.
+                            </p>
+                            <p class="text-slate-600 text-sm leading-relaxed">
+                                W ramach działalności statutowej Fundacji angażuje się w programy przeciwdziałania wykluczeniu zawodowemu, edukację ekonomiczną, ochronę miejsc pracy w sytuacjach kryzysowych oraz wspieranie dialogu międzykulturowego i integracji migrantów.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- TRANSPARENTNOŚĆ I DOKUMENTY PDF -->
+                <article id="transparentnosc" class="luxury-card-light lg:col-span-5 p-8 rounded-3xl bg-white border-2 border-slate-200 flex flex-col justify-between space-y-6">
+                    <div class="space-y-3">
+                        <span class="text-xs font-extrabold uppercase tracking-widest text-bk-blue">Transparentność i Dokumenty</span>
+                        <h3 class="font-sans text-2xl font-bold text-bk-slate">Statut i Sprawozdawczość</h3>
+                        <p class="text-slate-600 text-xs leading-relaxed">
+                            Fundacja BK Capital realizuje obowiązki sprawozdawcze wobec właściwego ministra oraz sądu rejestrowego. Poniżej udostępniamy dokumenty rejestrowe i statutowe organizacji:
+                        </p>
+                    </div>
+
+                    <div class="space-y-3 text-xs">
+                        <!-- LINK DO PLIKU PDF ZE STATUTEM (należy wgrać plik statut-fundacji-bk-capital.pdf na serwer) -->
+                        <a href="statut-fundacji-bk-capital.pdf" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-blue-50 border border-slate-200 transition-colors group">
+                            <div class="flex items-center gap-3">
+                                <span class="text-lg">📄</span>
+                                <div>
+                                    <span class="font-bold text-bk-slate block group-hover:text-bk-blue">Statut Fundacji BK Capital (PDF)</span>
+                                    <span class="text-[11px] text-slate-500">Oficjalny akt określający cele pożytku publicznego</span>
+                                </div>
+                            </div>
+                            <span class="font-bold text-bk-blue">Pobierz</span>
+                        </a>
+
+                        <button type="button" onclick="openModal('statut-modal')" class="w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-blue-50 border border-slate-200 transition-colors text-left group">
+                            <div class="flex items-center gap-3">
+                                <span class="text-lg">⚖️</span>
+                                <div>
+                                    <span class="font-bold text-bk-slate block group-hover:text-bk-blue">Wyciąg z celów statutowych (Podgląd)</span>
+                                    <span class="text-[11px] text-slate-500">Podsumowanie misji i zasad non-profit online</span>
+                                </div>
+                            </div>
+                            <span class="font-bold text-bk-blue">Zobacz</span>
+                        </button>
+
+                        <a href="https://wyszukiwarka-krs.ms.gov.pl/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-blue-50 border border-slate-200 transition-colors group">
+                            <div class="flex items-center gap-3">
+                                <span class="text-lg">🏛️</span>
+                                <div>
+                                    <span class="font-bold text-bk-slate block group-hover:text-bk-blue">Weryfikacja w Rejestrze KRS (MS Gov)</span>
+                                    <span class="text-[11px] text-slate-500">Numer KRS: 0000861638</span>
+                                </div>
+                            </div>
+                            <span class="font-bold text-bk-blue">Sprawdź &nearr;</span>
+                        </a>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <!-- SEKCJA BAZY WIEDZY & SEO ARTICLES -->
-                <section id="baza-wiedzy" class="max-w-7xl mx-auto px-6 space-y-8">
-            <div class="text-center max-w-3xl mx-auto space-y-3"><span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Jak możemy pomóc</span><h2 class="font-sans text-3xl sm:text-4xl font-bold text-bk-slate">Praktyczne wsparcie w zmianie</h2><p class="text-slate-600 text-sm">Pracujemy z organizacjami na różnych etapach rozwoju — od planowania kierunku działania po wdrażanie złożonych zmian.</p></div>
-            <div class="grid md:grid-cols-3 gap-6">
-                <article class="luxury-card-light p-6 rounded-3xl space-y-3"><span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2.5 py-1 rounded-md inline-block">Strategia</span><h3 class="font-bold text-bk-slate text-base leading-snug">Rozwój i doradztwo gospodarcze</h3><p class="text-slate-600 text-xs leading-relaxed">Analiza wyzwań firmy, planowanie rozwoju i usprawnianie procesów operacyjnych.</p></article>
-                <article class="luxury-card-light p-6 rounded-3xl space-y-3"><span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2.5 py-1 rounded-md inline-block">Mobilność międzynarodowa</span><h3 class="font-bold text-bk-slate text-base leading-snug">Transgraniczna migracja pracowników</h3><p class="text-slate-600 text-xs leading-relaxed">Planowanie procesów współpracy i adaptacji w związku z międzynarodową mobilnością kadr.</p></article>
-                <article class="luxury-card-light p-6 rounded-3xl space-y-3"><span class="text-[10px] font-bold uppercase tracking-wider text-blue-800 bg-blue-50 px-2.5 py-1 rounded-md inline-block">Transformacja</span><h3 class="font-bold text-bk-slate text-base leading-snug">Restrukturyzacja przedsiębiorstw</h3><p class="text-slate-600 text-xs leading-relaxed">Przygotowanie zmian organizacyjnych i operacyjnych oraz wsparcie ich realizacji.</p></article>
-            </div>
-        </section>
-
-        <!-- CENTRUM KONTAKTU I MAPA -->
+        <!-- CENTRUM KONTAKTU I ZGŁOSZEŃ BENEFICJENTÓW -->
         <section id="kontakt" class="max-w-7xl mx-auto px-6">
             <div class="luxury-card-light rounded-3xl overflow-hidden shadow-xl">
                 <div class="grid lg:grid-cols-12">
@@ -361,65 +491,71 @@ Total output lines: 1
                     <!-- FORMULARZ KONTAKTOWY PODŁĄCZONY POD FORMSPREE -->
                     <div class="lg:col-span-7 p-8 sm:p-14 space-y-8 bg-white">
                         <div>
-                            <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Kontakt Oficjalny</span>
-                            <h2 class="font-sans text-3xl font-bold text-bk-slate mt-1">Skontaktuj się z Fundacją</h2>
-                            <p class="text-slate-500 text-xs mt-2">Prześlij wiadomość – sekretariat odpowie tak szybko, jak to możliwe.</p>
+                            <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue">Zgłoszenia i Kontakt</span>
+                            <h2 class="font-sans text-3xl font-bold text-bk-slate mt-1">Skorzystaj ze wsparcia lub dołącz do nas</h2>
+                            <p class="text-slate-500 text-xs mt-2">Wypełnij formularz, aby zapisać się na bezpłatne warsztaty, poprosić o wsparcie merytoryczne lub zgłosić chęć udziału w wolontariacie.</p>
                         </div>
 
                         <form id="contact-form" action="https://formspree.io/f/mppzdpky" method="POST" class="space-y-4">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Imię i Nazwisko:</label>
-                                    <input type="text" name="name" required placeholder="np. Jan Kowalski" class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue">
+                                    <label for="name-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Imię i Nazwisko / Organizacja:</label>
+                                    <input id="name-input" type="text" name="name" required placeholder="np. Jan Kowalski" class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue">
                                 </div>
                                 <div>
-                                    <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Telefon lub E-mail:</label>
-                                    <input type="text" name="reply_to" required placeholder="Dane do kontaktu" class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue">
+                                    <label for="reply-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Telefon lub E-mail:</label>
+                                    <input id="reply-input" type="text" name="reply_to" required placeholder="Dane do kontaktu zwrotnego" class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue">
                                 </div>
                             </div>
 
                             <div>
-                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Wybrany Sektor Działalności:</label>
-                                <select name="sector" id="sektor-select" class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue">
-                                    <option>Doradztwo gospodarcze</option>
-                                    <option>Doradztwo w zakresie transgranicznej migracji pracowników</option>
-                                    <option>Restrukturyzacja przedsiębiorstw</option>
-                                    <option>Zapytanie Ogólne</option>
+                                <label for="sektor-select" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Cel zgłoszenia / Wybrany program:</label>
+                                <select name="program" id="sektor-select" class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue">
+                                    <option value="Wniosek o bezpłatne wsparcie (Beneficjent)">Wniosek o bezpłatne wsparcie (Beneficjent)</option>
+                                    <option value="Program: Integracja i wsparcie cudzoziemców">Program: Integracja i wsparcie cudzoziemców</option>
+                                    <option value="Program: Edukacja ekonomiczna i prawna">Program: Edukacja ekonomiczna i prawna</option>
+                                    <option value="Program: Wsparcie w kryzysie i ochrona miejsc pracy">Program: Wsparcie w kryzysie i ochrona miejsc pracy</option>
+                                    <option value="Zgłoszenie do wolontariatu / współpracy pro bono">Zgłoszenie do wolontariatu / współpracy pro bono</option>
+                                    <option value="Partnerstwo NGO / Sprawy statutowe">Partnerstwo społeczne NGO / Sprawy ogólne</option>
                                 </select>
                             </div>
 
                             <div>
-                                <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Treść wiadomości:</label>
-                                <textarea name="message" rows="4" required placeholder="Napisz w czym możemy Ci pomóc..." class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue"></textarea>
+                                <label for="message-input" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Opis sytuacji lub wiadomość:</label>
+                                <textarea id="message-input" name="message" rows="4" required placeholder="Opisz krótko, jakiego wsparcia potrzebujesz lub w jaki sposób chcesz zaangażować się w działania Fundacji..." class="w-full p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-bk-slate focus:outline-none focus:border-bk-blue"></textarea>
                             </div>
 
                             <button type="submit" data-fs-submit-btn class="w-full py-4 navy-gradient-bg text-white font-extrabold text-xs uppercase tracking-widest rounded-xl transition-all shadow-md hover:brightness-110">
-                                Wyślij Wiadomość
+                                Wyślij Zgłoszenie do Fundacji
                             </button>
-                            <p class="text-[10px] leading-relaxed text-slate-500">Dane z formularza wykorzystamy do odpowiedzi na wiadomość. Szczegóły przetwarzania opisuje <a href="polityka-prywatnosci.html" class="text-blue-800 underline font-semibold">informacja RODO</a>.</p>
+                            <p class="text-[10px] leading-relaxed text-slate-500">Dane z formularza przetwarzamy wyłącznie w celu udzielenia odpowiedzi oraz realizacji działań statutowych non-profit. Szczegóły opisuje <a href="polityka-prywatnosci.html" class="text-blue-800 underline font-semibold">informacja RODO</a>.</p>
                         </form>
                     </div>
 
                     <!-- METRYKA PAŃSTWOWA Z MAPĄ GOOGLE -->
                     <div class="lg:col-span-5 p-8 sm:p-14 bg-bk-slate text-white border-t lg:border-t-0 lg:border-l border-slate-800 flex flex-col justify-between space-y-6">
                         <div>
-                            <span class="text-xs font-extrabold uppercase tracking-widest text-sky-300">Dane Rejestrowe i Siedziba</span>
+                            <span class="text-xs font-extrabold uppercase tracking-widest text-sky-300">Dane Rejestrowe NGO i Siedziba</span>
                             <h3 class="font-sans text-2xl font-bold text-white mt-2">Fundacja BK Capital</h3>
-                            <p class="text-slate-300 text-xs mt-1">ul. Celna 13/17, 30-507 Kraków</p>
+                            <p class="text-slate-300 text-xs mt-1">ul. Celna 13/17, 30-507 Kraków, Polska</p>
                         </div>
 
                         <div class="space-y-3 text-xs">
                             <div class="p-3.5 rounded-xl bg-slate-800/80 border border-slate-700">
-                                <span class="text-slate-400 block mb-0.5">Infolinia Kontaktowa:</span>
+                                <span class="text-slate-400 block mb-0.5">Telefon dla Beneficjentów i Partnerów:</span>
                                 <a href="tel:+48664901126" class="text-sky-300 font-bold text-sm">+48 664 901 126</a>
                             </div>
                             <div class="p-3.5 rounded-xl bg-slate-800/80 border border-slate-700">
-                                <span class="text-slate-400 block mb-0.5">Poczta Elektroniczna:</span>
+                                <span class="text-slate-400 block mb-0.5">Poczta Elektroniczna Fundacji:</span>
                                 <a href="mailto:kontakt@fundacjabkcapital.pl" class="text-white font-bold text-sm">kontakt@fundacjabkcapital.pl</a>
                             </div>
                         </div>
 
                         <div class="space-y-2 text-xs font-mono bg-slate-900/90 p-4 rounded-2xl border border-slate-800">
+                            <div class="flex justify-between py-1 border-b border-slate-800">
+                                <span class="text-slate-400">Forma prawna:</span>
+                                <span class="text-sky-300 font-bold">Fundacja (Non-Profit)</span>
+                            </div>
                             <div class="flex justify-between py-1 border-b border-slate-800">
                                 <span class="text-slate-400">KRS:</span>
                                 <span class="text-white font-bold">0000861638</span>
@@ -440,7 +576,7 @@ Total output lines: 1
 
                         <!-- MODUŁ INTERAKTYWNEJ MAPY GOOGLE -->
                         <div class="space-y-2 pt-2">
-                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block">Lokalizacja na Mapie:</span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400 block">Lokalizacja Siedziby na Mapie:</span>
                             <div class="w-full h-44 rounded-2xl overflow-hidden border border-slate-700 shadow-md">
                                 <div id="map-placeholder" class="h-full flex flex-col items-center justify-center gap-3 bg-slate-800 px-5 text-center text-slate-300">
                                     <span class="text-sm font-semibold">Mapa Google jest opcjonalna</span>
@@ -456,6 +592,24 @@ Total output lines: 1
             </div>
         </section>
 
+        <!-- ENGLISH SUMMARY FOR INTERNATIONAL VERIFIERS (GOOGLE / GOODSTACK) -->
+        <section id="about-en" lang="en" class="max-w-7xl mx-auto px-6">
+            <div class="p-8 sm:p-10 rounded-3xl bg-slate-100 border border-slate-200 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-4xl">
+                    <span class="text-[11px] font-extrabold uppercase tracking-widest text-bk-blue block">🇬🇧 About Us &bull; Non-Profit Status Verification (English Summary)</span>
+                    <h2 class="font-sans text-xl font-bold text-bk-slate">Fundacja BK Capital – Registered Polish Non-Profit Organization</h2>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        <strong>Fundacja BK Capital</strong> is a registered Polish non-profit organization (National Court Register KRS: <span class="krs-value font-semibold">0000861638</span>, Tax ID NIP: <span class="krs-value font-semibold">6793206112</span>) dedicated to social and professional integration, free economic education, and supporting individuals and local initiatives in crisis. Our statutory activities are non-commercial and focused exclusively on public benefit. All funds raised by the Foundation are allocated strictly toward our statutory charitable and educational programs.
+                    </p>
+                </div>
+                <div class="shrink-0">
+                    <a href="mailto:kontakt@fundacjabkcapital.pl" class="inline-block px-5 py-3 rounded-xl bg-white border border-slate-300 text-bk-slate font-bold text-xs hover:bg-slate-50 transition-colors">
+                        Contact Desk (EN/PL)
+                    </a>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- FOOTER / STOPKA Z WBUDOWANYM SEKTOREM FAQ -->
@@ -466,38 +620,38 @@ Total output lines: 1
             <div id="faq" class="space-y-6 pb-12 border-b border-slate-200">
                 <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-2">
                     <div>
-                        <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue block mb-1">Informator Merytoryczny</span>
+                        <span class="text-xs font-extrabold uppercase tracking-[0.3em] text-bk-blue block mb-1">Informator dla Beneficjentów</span>
                         <h2 class="font-sans text-2xl font-bold text-bk-slate">Najczęściej Zadawane Pytania (FAQ)</h2>
                     </div>
-                    <p class="text-slate-500 text-xs">Szybkie odpowiedzi na kluczowe pytania dotyczące Fundacji</p>
+                    <p class="text-slate-500 text-xs">Odpowiedzi na kluczowe pytania dotyczące bezpłatnego wsparcia Fundacji</p>
                 </div>
 
                 <div class="grid md:grid-cols-2 gap-6">
                     <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                        <h3 class="font-bold text-bk-slate text-sm">1. Jakie są główne cele działalności Fundacji BK Capital?</h3>
+                        <h3 class="font-bold text-bk-slate text-sm">1. Czy pomoc i szkolenia oferowane przez Fundację są bezpłatne?</h3>
                         <p class="text-slate-600 text-xs leading-relaxed">
-                            Fundacja wspiera przedsiębiorstwa poprzez doradztwo gospodarcze, doradztwo związane z transgraniczną migracją pracowników oraz restrukturyzację.
+                            Tak. Fundacja BK Capital jest organizacją non-profit. Nasze programy edukacyjne, kursy adaptacyjne dla cudzoziemców oraz wsparcie w kryzysie są realizowane nieodpłatnie na rzecz beneficjentów w ramach działalności statutowej.
                         </p>
                     </div>
 
                     <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                        <h3 class="font-bold text-bk-slate text-sm">2. Jakie usługi oferuje Fundacja BK Capital?</h3>
+                        <h3 class="font-bold text-bk-slate text-sm">2. Kto może zostać beneficjentem programów Fundacji?</h3>
                         <p class="text-slate-600 text-xs leading-relaxed">
-                            Fundacja oferuje doradztwo gospodarcze, doradztwo w zakresie transgranicznej migracji pracowników oraz wsparcie w restrukturyzacji przedsiębiorstw.
+                            Z naszych działań mogą skorzystać osoby zagrożone wykluczeniem zawodowym, cudzoziemcy i migranci adaptujący się w Polsce, osoby poszukujące wiedzy z zakresu prawa pracy i ekonomii oraz lokalne inicjatywy społeczne w sytuacjach kryzysowych.
                         </p>
                     </div>
 
                     <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                         <h3 class="font-bold text-bk-slate text-sm">3. Gdzie mieści się oficjalna siedziba organizacji?</h3>
                         <p class="text-slate-600 text-xs leading-relaxed">
-                            Siedziba Fundacji znajduje się przy ul. Celnej 13/17 w Krakowie (kod pocztowy: 30-507). Organem rejestrowym jest Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie.
+                            Siedziba Fundacji znajduje się przy ul. Celnej 13/17 w Krakowie (30-507). Fundacja jest wpisana do Krajowego Rejestru Sądowego pod numerem KRS 0000861638 przez Sąd Rejonowy dla Krakowa-Śródmieścia.
                         </p>
                     </div>
 
                     <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                        <h3 class="font-bold text-bk-slate text-sm">4. Jak można skontaktować się z sekretariatem w sprawie współpracy?</h3>
+                        <h3 class="font-bold text-bk-slate text-sm">4. Jak zgłosić się na warsztaty lub zostać wolontariuszem?</h3>
                         <p class="text-slate-600 text-xs leading-relaxed">
-                            Zapraszamy do skorzystania z powyższego formularza kontaktowego, bezpośredniego kontaktu telefonicznego (+48 664 901 126) lub e-mailowego (kontakt@fundacjabkcapital.pl).
+                            Wystarczy wypełnić formularz zgłoszeniowy na naszej stronie, wybierając odpowiedni program lub wolontariat, bądź skontaktować się bezpośrednio telefonicznie (+48 664 901 126) lub mailowo (kontakt@fundacjabkcapital.pl).
                         </p>
                     </div>
                 </div>
@@ -505,21 +659,22 @@ Total output lines: 1
 
             <!-- LINKI NAWIGACYJNE STOPKI -->
             <div class="flex flex-col md:flex-row justify-between items-center gap-4 border-b border-slate-200 pb-8">
-                <div class="flex items-center">
+                <div class="flex items-center gap-3">
                     <img src="logo.jpg" alt="Fundacja BK Capital Logo" class="h-9 w-auto object-contain">
+                    <span class="text-[11px] font-bold text-slate-500 uppercase tracking-wider">Organizacja Non-Profit</span>
                 </div>
                 <div class="flex flex-wrap justify-center gap-6 text-slate-600 font-semibold">
-                    
-                    <button onclick="openModal('statut-modal')" class="hover:text-bk-blue transition-colors">Statut Fundacji</button>
-                    <a href="polityka-prywatnosci.html" class="hover:text-bk-blue transition-colors">Polityka Prywatności</a>
+                    <a href="statut-fundacji-bk-capital.pdf" target="_blank" rel="noopener" class="hover:text-bk-blue transition-colors">Statut Fundacji (PDF)</a>
+                    <button onclick="openModal('statut-modal')" class="hover:text-bk-blue transition-colors">Cele Statutowe</button>
+                    <a href="polityka-prywatnosci.html" class="hover:text-bk-blue transition-colors">Polityka Prywatności i RODO</a>
                     <a href="polityka-cookies.html" class="hover:text-bk-blue transition-colors">Polityka Cookies</a>
                     <button onclick="showCookieBanner()" class="hover:text-bk-blue transition-colors">Ustawienia Cookies</button>
                 </div>
             </div>
 
-            <!-- COPIRIGHT I METRYKA -->
+            <!-- COPYRIGHT I METRYKA -->
             <div class="flex flex-col sm:flex-row justify-between items-center gap-2 text-slate-500">
-                <p>&copy; 2026 Fundacja BK Capital. Wszystkie prawa zastrzeżone.</p>
+                <p>&copy; 2026 Fundacja BK Capital – Organizacja Pozarządowa Non-Profit. Wszystkie prawa zastrzeżone.</p>
                 <p>KRS: <span class="krs-value">0000861638</span> &bull; NIP: <span class="krs-value">6793206112</span> &bull; REGON: <span class="krs-value">387222545</span></p>
             </div>
         </div>
@@ -527,7 +682,7 @@ Total output lines: 1
 
     <!-- PŁYWAJĄCY PRZYCISK KONTAKTOWY (FLOATING ACTION BUTTON) -->
     <div class="fixed bottom-6 right-6 z-40">
-        <button onclick="openModal('top-contact-modal')" class="w-14 h-14 rounded-full navy-gradient-bg text-white font-bold text-2xl flex items-center justify-center shadow-2xl hover:scale-110 transition-transform focus:outline-none" aria-label="Szybki kontakt">
+        <button onclick="openModal('top-contact-modal')" class="w-14 h-14 rounded-full navy-gradient-bg text-white font-bold text-2xl flex items-center justify-center shadow-2xl hover:scale-110 transition-transform focus:outline-none" aria-label="Kontakt z Fundacją">
             💬
         </button>
     </div>
@@ -541,7 +696,7 @@ Total output lines: 1
         </div>
     </div>
 
-    <!-- MODAL WYBORU SZYBKIEGO KONTAKTU -->
+    <!-- MODAL SZYBKIEGO KONTAKTU -->
     <div id="top-contact-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-sm w-full p-6 space-y-5 shadow-2xl border border-slate-200 text-center relative">
             <button onclick="closeModal('top-contact-modal')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
@@ -551,8 +706,8 @@ Total output lines: 1
             </div>
             
             <div>
-                <h3 class="font-sans font-bold text-bk-slate text-lg">Szybki Kontakt</h3>
-                <p class="text-slate-500 text-xs mt-1">Wybierz dogodną dla Ciebie formę kontaktu z sekretariatem Fundacji:</p>
+                <h3 class="font-sans font-bold text-bk-slate text-lg">Kontakt dla Beneficjentów</h3>
+                <p class="text-slate-500 text-xs mt-1">Potrzebujesz bezpłatnego wsparcia lub chcesz dołączyć do naszych programów społecznych? Skontaktuj się z nami:</p>
             </div>
 
             <div class="space-y-3 pt-2">
@@ -565,7 +720,7 @@ Total output lines: 1
             </div>
 
             <button onclick="closeModal('top-contact-modal')" class="text-xs text-slate-400 hover:text-slate-600 underline font-medium">
-                Anuluj
+                Zamknij okno
             </button>
         </div>
     </div>
@@ -574,12 +729,18 @@ Total output lines: 1
     <div id="statut-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
         <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
             <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
-                <h3 class="font-sans font-bold text-base">Statut Fundacji BK Capital</h3>
+                <h3 class="font-sans font-bold text-base">Informacja Statutowa – Fundacja BK Capital</h3>
                 <button onclick="closeModal('statut-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
             </div>
             <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-4 leading-relaxed">
-                <p><strong>Rozdział I:</strong> Fundacja działa na podstawie przepisów ustawy o fundacjach z dnia 6 kwietnia 1984 r. Siedzibą jest Kraków.</p>
-                <p><strong>Rozdział II:</strong> Cele Fundacji obejmują wspieranie przedsiębiorczości, doradztwo gospodarcze, rozwój współpracy międzynarodowej oraz wspieranie organizacji w procesach zmian i restrukturyzacji.</p>
+                <p><strong>Postanowienia ogólne:</strong> Fundacja BK Capital (KRS: 0000861638) działa na podstawie przepisów ustawy z dnia 6 kwietnia 1984 r. o fundacjach oraz postanowień Statutu. Siedzibą Fundacji jest miasto Kraków.</p>
+                <p><strong>Charakter Non-Profit:</strong> Fundacja jest organizacją pozarządową działającą na rzecz dobra publicznego. Fundacja nie działa w celu osiągnięcia zysku, a wszelkie pozyskane środki finansowe i majątkowe przeznaczane są wyłącznie na realizację jej celów statutowych.</p>
+                <p><strong>Cele Statutowe i Działania Pożytku Publicznego:</strong> Cele Fundacji obejmują przeciwdziałanie wykluczeniu społecznemu i zawodowemu, wspieranie integracji i adaptacji cudzoziemców w Polsce, prowadzenie bezpłatnej edukacji ekonomicznej i prawnej, wspieranie rozwoju lokalnego, przedsiębiorczości społecznej oraz pomoc osobom i inicjatywom znajdującym się w sytuacjach kryzysowych.</p>
+                <div class="pt-2">
+                    <a href="statut-fundacji-bk-capital.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-bk-blue font-bold underline">
+                        📄 Pobierz pełny tekst Statutu Fundacji w formacie PDF
+                    </a>
+                </div>
             </div>
             <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
                 <button onclick="closeModal('statut-modal')" class="px-6 py-2.5 navy-gradient-bg text-white font-extrabold text-xs rounded-xl">Zamknij</button>
@@ -627,6 +788,17 @@ Total output lines: 1
         function closeModal(id) {
             const m = document.getElementById(id);
             if(m) { m.classList.add('hidden'); m.classList.remove('flex'); }
+        }
+
+        function selectProgram(optionValue) {
+            const select = document.getElementById('sektor-select');
+            if (!select) return;
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value === optionValue) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
         }
 
         function toggleMobileMenu() {
@@ -685,10 +857,10 @@ Total output lines: 1
                             <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6"/></svg>
                         </div>
                         <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-bk-blue">Fundacja BK Capital</p>
-                        <h3 class="mt-2 font-sans text-2xl sm:text-3xl font-extrabold text-bk-slate">Dziękujemy za wiadomość!</h3>
-                        <p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-600">Twoja wiadomość została wysłana do Fundacji BK Capital. Skontaktujemy się z Tobą, korzystając z podanych danych.</p>
+                        <h3 class="mt-2 font-sans text-2xl sm:text-3xl font-extrabold text-bk-slate">Dziękujemy za zgłoszenie!</h3>
+                        <p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-600">Twoja wiadomość została przekazana do zespołu Fundacji BK Capital. Skontaktujemy się z Tobą tak szybko, jak to możliwe.</p>
                         <div class="mt-6 flex flex-col sm:flex-row justify-center gap-3">
-                            <a href="mailto:kontakt@fundacjabkcapital.pl" class="rounded-xl navy-gradient-bg px-5 py-3 text-xs font-bold text-white hover:brightness-110">Napisz do Fundacji</a>
+                            <a href="mailto:kontakt@fundacjabkcapital.pl" class="rounded-xl navy-gradient-bg px-5 py-3 text-xs font-bold text-white hover:brightness-110">Napisz bezpośrednio</a>
                             <a href="#o-nas" class="rounded-xl border border-slate-300 bg-white px-5 py-3 text-xs font-bold text-bk-slate hover:bg-slate-50">Wróć do strony</a>
                         </div>
                     </div>`;
