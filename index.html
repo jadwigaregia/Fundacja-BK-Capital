@@ -105,7 +105,7 @@
         <div class="max-w-7xl mx-auto px-3 sm:px-6 min-h-16 sm:h-20 flex items-center justify-between gap-2">
             
             <!-- OFICJALNE LOGO GRAFICZNE -->
-            <a href="#" class="flex items-center group" aria-label="Strona główna Fundacji BK Capital">
+            <a href="/" class="flex items-center group" aria-label="Strona główna Fundacji BK Capital">
                 <img src="logo.jpg" alt="Fundacja BK Capital Logo" class="h-10 sm:h-12 w-auto max-w-[150px] sm:max-w-none object-contain group-hover:scale-105 transition-transform">
             </a>
 
@@ -674,7 +674,7 @@
     </div>
 
     <!-- WYBÓR COOKIES -->
-    <div id="cookie-banner" role="dialog" aria-label="Wybór plików cookies" aria-describedby="cookie-message" class="fixed bottom-3 left-3 right-3 sm:left-6 sm:right-auto sm:max-w-lg max-h-[75vh] overflow-y-auto bg-bk-slate text-white p-4 sm:p-5 rounded-2xl shadow-2xl border border-slate-700 z-50 hidden">
+    <div id="cookie-banner" role="dialog" aria-label="Wybór plików cookies" aria-describedby="cookie-message" class="fixed bottom-3 left-3 right-3 sm:left-6 sm:right-auto sm:max-w-md max-h-[75vh] overflow-y-auto bg-bk-slate text-white p-4 sm:p-5 rounded-2xl shadow-2xl border border-slate-700 z-50 hidden">
         <p id="cookie-message" class="text-xs sm:text-sm text-slate-200 leading-relaxed">Mapa Google jest opcjonalna i załaduje się dopiero po akceptacji. Strona nie uruchamia narzędzi analitycznych ani reklamowych. <a href="polityka-cookies.html" class="text-sky-300 underline">Polityka cookies</a> · <a href="polityka-prywatnosci.html" class="text-sky-300 underline">RODO i prywatność</a>.</p>
         <div class="flex flex-col sm:flex-row sm:justify-end gap-2 mt-4">
             <button type="button" onclick="rejectCookies()" class="px-4 py-2.5 rounded-xl border border-slate-500 text-slate-100 text-xs font-bold">Tylko niezbędne</button>
@@ -704,156 +704,3 @@
                     <span>Wyślij E-mail</span>
                 </a>
             </div>
-
-            <button onclick="closeModal('top-contact-modal')" class="text-xs text-slate-400 hover:text-slate-600 underline font-medium">
-                Zamknij okno
-            </button>
-        </div>
-    </div>
-
-    <!-- MODAL STATUT -->
-    <div id="statut-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
-            <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
-                <h3 class="font-sans font-bold text-base">Informacja Statutowa – Fundacja BK Capital</h3>
-                <button onclick="closeModal('statut-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
-            </div>
-            <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-4 leading-relaxed">
-                <p><strong>Postanowienia ogólne:</strong> Fundacja BK Capital (KRS: 0000861638) działa na podstawie przepisów ustawy z dnia 6 kwietnia 1984 r. o fundacjach oraz postanowień Statutu. Siedzibą Fundacji jest miasto Kraków.</p>
-                <p><strong>Charakter Non-Profit:</strong> Fundacja jest organizacją pozarządową działającą na rzecz dobra publicznego. Fundacja nie działa w celu osiągnięcia zysku, a wszelkie pozyskane środki finansowe i majątkowe przeznaczane są wyłącznie na realizację jej celów statutowych.</p>
-                <p><strong>Cele Statutowe i Działania Pożytku Publicznego:</strong> Cele Fundacji obejmują przeciwdziałanie wykluczeniu społecznemu i zawodowemu, wspieranie integracji i adaptacji cudzoziemców w Polsce, prowadzenie bezpłatnej edukacji ekonomicznej i prawnej, wspieranie rozwoju lokalnego, przedsiębiorczości społecznej oraz pomoc osobom i inicjatywom znajdującym się w sytuacjach kryzysowych.</p>
-                <div class="pt-2">
-                    <a href="statut-fundacja-bk-capital.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-bk-blue font-bold underline">
-                        Pobierz pełny tekst Statutu Fundacji w formacie PDF
-                    </a>
-                </div>
-            </div>
-            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
-                <button onclick="closeModal('statut-modal')" class="px-6 py-2.5 navy-gradient-bg text-white font-extrabold text-xs rounded-xl">Zamknij</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL RODO -->
-    <div id="rodo-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-lg w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
-            <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
-                <h3 class="font-bold text-sm">Klauzula Informacyjna RODO</h3>
-                <button onclick="closeModal('rodo-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
-            </div>
-            <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-3 leading-relaxed">
-                <p>Administratorem danych osobowych jest <strong>Fundacja BK Capital</strong> z siedzibą przy ul. Celnej 13/17, 30-507 Kraków, KRS: <span class="krs-value">0000861638</span>. W sprawach prywatności napisz na <a href="mailto:kontakt@fundacjabkcapital.pl" class="text-bk-blue font-bold underline">kontakt@fundacjabkcapital.pl</a>. Informacje o celach, podstawach, prawach i sposobie kontaktu znajdują się w <a href="polityka-prywatnosci.html" class="text-bk-blue font-bold underline">polityce prywatności i informacji RODO</a>.</p>
-            </div>
-            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
-                <button onclick="closeModal('rodo-modal')" class="px-6 py-2.5 bg-slate-800 text-white font-bold text-xs rounded-xl">Zamknij</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- MODAL COOKIES -->
-    <div id="cookies-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-lg w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
-            <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
-                <h3 class="font-bold text-sm">Polityka Plików Cookies</h3>
-                <button onclick="closeModal('cookies-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
-            </div>
-            <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-3 leading-relaxed">
-                <p>Strona nie uruchamia obecnie narzędzi analitycznych ani reklamowych. Mapa Google jest opcjonalna i jest pobierana dopiero po akceptacji cookies opcjonalnych. Wybór zamyka komunikat do odświeżenia strony i nie jest zapisywany w pamięci lokalnej ani trwałych cookies. Pełne informacje zawiera <a href="polityka-cookies.html" class="text-bk-blue font-bold underline">polityka plików cookies</a>.</p>
-            </div>
-            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
-                <button onclick="closeModal('cookies-modal')" class="px-6 py-2.5 bg-slate-800 text-white font-bold text-xs rounded-xl">Zamknij</button>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        function openModal(id) {
-            const m = document.getElementById(id);
-            if(m) { m.classList.remove('hidden'); m.classList.add('flex'); }
-        }
-        function closeModal(id) {
-            const m = document.getElementById(id);
-            if(m) { m.classList.add('hidden'); m.classList.remove('flex'); }
-        }
-
-        function selectProgram(optionValue) {
-            const select = document.getElementById('sektor-select');
-            if (!select) return;
-            for (let i = 0; i < select.options.length; i++) {
-                if (select.options[i].value === optionValue) {
-                    select.selectedIndex = i;
-                    break;
-                }
-            }
-        }
-
-        function toggleMobileMenu() {
-            const menu = document.getElementById('mobile-menu');
-            const button = document.getElementById('mobile-menu-button');
-            if (!menu || !button) return;
-            const open = menu.classList.toggle('hidden') === false;
-            button.setAttribute('aria-expanded', String(open));
-            button.setAttribute('aria-label', open ? 'Zamknij menu' : 'Otwórz menu');
-        }
-        function closeMobileMenu() {
-            const menu = document.getElementById('mobile-menu');
-            const button = document.getElementById('mobile-menu-button');
-            if (menu) menu.classList.add('hidden');
-            if (button) {
-                button.setAttribute('aria-expanded', 'false');
-                button.setAttribute('aria-label', 'Otwórz menu');
-            }
-        }
-        function showCookieBanner() {
-            const banner = document.getElementById('cookie-banner');
-            if (banner) banner.classList.remove('hidden');
-        }
-        function hideCookieBanner() {
-            const banner = document.getElementById('cookie-banner');
-            if (banner) banner.classList.add('hidden');
-        }
-        function acceptCookies() {
-            const map = document.getElementById('google-map');
-            const placeholder = document.getElementById('map-placeholder');
-            if (map && map.dataset.src) {
-                map.src = map.dataset.src;
-                map.classList.remove('hidden');
-                if (placeholder) placeholder.classList.add('hidden');
-            }
-            hideCookieBanner();
-        }
-        function rejectCookies() {
-            hideCookieBanner();
-        }
-        document.addEventListener('DOMContentLoaded', showCookieBanner);
-    </script>
-
-    <script>
-        window.formspree = window.formspree || function () {
-            (window.formspree.q = window.formspree.q || []).push(arguments);
-        };
-        window.formspree('initForm', {
-            formElement: '#contact-form',
-            formId: 'mppzdpky',
-            renderSuccess: ({ form }) => {
-                form.className = 'space-y-5';
-                form.innerHTML = `
-                    <div role="status" aria-live="polite" class="rounded-2xl border border-blue-200 bg-blue-50 p-6 sm:p-8 text-center">
-                        <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full navy-gradient-bg text-white shadow-md" aria-hidden="true">
-                            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6"/></svg>
-                        </div>
-                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-bk-blue">Fundacja BK Capital</p>
-                        <h3 class="mt-2 font-sans text-2xl sm:text-3xl font-extrabold text-bk-slate">Dziękujemy za zgłoszenie!</h3>
-                        <p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-600">Twoja wiadomość została przekazana do zespołu Fundacji BK Capital. Skontaktujemy się z Tobą tak szybko, jak to możliwe.</p>
-                        <div class="mt-6 flex flex-col sm:flex-row justify-center gap-3">
-                            <a href="mailto:kontakt@fundacjabkcapital.pl" class="rounded-xl navy-gradient-bg px-5 py-3 text-xs font-bold text-white hover:brightness-110">Napisz bezpośrednio</a>
-                            <a href="#o-nas" class="rounded-xl border border-slate-300 bg-white px-5 py-3 text-xs font-bold text-bk-slate hover:bg-slate-50">Wróć do strony</a>
-                        </div>
-                    </div>`;
-            }
-        });
-    </script>
-    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
-
-</body>
-</html>
