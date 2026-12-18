@@ -124,21 +124,21 @@
                 <a href="#kontakt" onclick="selectProgram('Wniosek o bezpłatne wsparcie (Beneficjent)')" class="px-3 sm:px-5 py-2.5 rounded-xl navy-gradient-bg text-white font-extrabold text-[10px] sm:text-xs uppercase tracking-wider hover:brightness-110 transition-all shadow-md shadow-blue-900/15 whitespace-nowrap">
                     <span class="sm:hidden">Wsparcie</span><span class="hidden sm:inline">Skorzystaj ze wsparcia</span>
                 </a>
-                <button id="mobile-menu-button" type="button" onclick="toggleMobileMenu()" class="xl:hidden w-11 h-11 rounded-xl border border-slate-300 text-bk-slate flex items-center justify-center hover:bg-slate-100" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+                <button id="mobile-menu-button" type="button" class="xl:hidden w-11 h-11 rounded-xl border border-slate-300 text-bk-slate flex items-center justify-center hover:bg-slate-100" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
                     <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
                 </button>
             </div>
         </div>
         <nav id="mobile-menu" class="hidden xl:hidden border-t border-slate-200 bg-white px-4 py-3 shadow-lg" aria-label="Menu mobilne">
             <div class="max-w-7xl mx-auto grid grid-cols-2 gap-1 text-xs font-bold uppercase tracking-wide text-slate-700">
-                <a onclick="closeMobileMenu()" href="#o-nas" class="rounded-lg p-3 hover:bg-blue-50">Nasza Misja</a>
-                <a onclick="closeMobileMenu()" href="#dzialania" class="rounded-lg p-3 hover:bg-blue-50">Programy Statutowe</a>
-                <a onclick="closeMobileMenu()" href="#beneficjenci" class="rounded-lg p-3 hover:bg-blue-50">Dla Beneficjentów</a>
-                <a onclick="closeMobileMenu()" href="#wolontariat" class="rounded-lg p-3 hover:bg-blue-50">Wolontariat</a>
-                <a onclick="closeMobileMenu()" href="#transparentnosc" class="rounded-lg p-3 hover:bg-blue-50">Dokumenty / PDF</a>
-                <a onclick="closeMobileMenu()" href="#wladze" class="rounded-lg p-3 hover:bg-blue-50">Zarząd</a>
-                <a onclick="closeMobileMenu()" href="#kontakt" class="rounded-lg p-3 hover:bg-blue-50">Kontakt</a>
-                <a onclick="closeMobileMenu()" href="#about-en" class="rounded-lg p-3 hover:bg-blue-50">English (NGO Info)</a>
+                <a href="#o-nas" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Nasza Misja</a>
+                <a href="#dzialania" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Programy Statutowe</a>
+                <a href="#beneficjenci" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Dla Beneficjentów</a>
+                <a href="#wolontariat" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Wolontariat</a>
+                <a href="#transparentnosc" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Dokumenty / PDF</a>
+                <a href="#wladze" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Zarząd</a>
+                <a href="#kontakt" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">Kontakt</a>
+                <a href="#about-en" class="mobile-nav-link rounded-lg p-3 hover:bg-blue-50">English (NGO Info)</a>
             </div>
         </nav>
     </header>
@@ -704,3 +704,188 @@
                     <span>Wyślij E-mail</span>
                 </a>
             </div>
+
+            <button onclick="closeModal('top-contact-modal')" class="text-xs text-slate-400 hover:text-slate-600 underline font-medium">
+                Zamknij okno
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL STATUT -->
+    <div id="statut-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
+            <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
+                <h3 class="font-sans font-bold text-base">Informacja Statutowa – Fundacja BK Capital</h3>
+                <button onclick="closeModal('statut-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-4 leading-relaxed">
+                <p><strong>Postanowienia ogólne:</strong> Fundacja BK Capital (KRS: 0000861638) działa na podstawie przepisów ustawy z dnia 6 kwietnia 1984 r. o fundacjach oraz postanowień Statutu. Siedzibą Fundacji jest miasto Kraków.</p>
+                <p><strong>Charakter Non-Profit:</strong> Fundacja jest organizacją pozarządową działającą na rzecz dobra publicznego. Fundacja nie działa w celu osiągnięcia zysku, a wszelkie pozyskane środki finansowe i majątkowe przeznaczane są wyłącznie na realizację jej celów statutowych.</p>
+                <p><strong>Cele Statutowe i Działania Pożytku Publicznego:</strong> Cele Fundacji obejmują przeciwdziałanie wykluczeniu społecznemu i zawodowemu, wspieranie integracji i adaptacji cudzoziemców w Polsce, prowadzenie bezpłatnej edukacji ekonomicznej i prawnej, wspieranie rozwoju lokalnego, przedsiębiorczości społecznej oraz pomoc osobom i inicjatywom znajdującym się w sytuacjach kryzysowych.</p>
+                <div class="pt-2">
+                    <a href="statut-fundacja-bk-capital.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-bk-blue font-bold underline">
+                        Pobierz pełny tekst Statutu Fundacji w formacie PDF
+                    </a>
+                </div>
+            </div>
+            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+                <button onclick="closeModal('statut-modal')" class="px-6 py-2.5 navy-gradient-bg text-white font-extrabold text-xs rounded-xl">Zamknij</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL RODO -->
+    <div id="rodo-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
+            <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
+                <h3 class="font-bold text-sm">Klauzula Informacyjna RODO</h3>
+                <button onclick="closeModal('rodo-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-3 leading-relaxed">
+                <p>Administratorem danych osobowych jest <strong>Fundacja BK Capital</strong> z siedzibą przy ul. Celnej 13/17, 30-507 Kraków, KRS: <span class="krs-value">0000861638</span>. W sprawach prywatności napisz na <a href="mailto:kontakt@fundacjabkcapital.pl" class="text-bk-blue font-bold underline">kontakt@fundacjabkcapital.pl</a>. Informacje o celach, podstawach, prawach i sposobie kontaktu znajdują się w <a href="polityka-prywatnosci.html" class="text-bk-blue font-bold underline">polityce prywatności i informacji RODO</a>.</p>
+            </div>
+            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+                <button onclick="closeModal('rodo-modal')" class="px-6 py-2.5 bg-slate-800 text-white font-bold text-xs rounded-xl">Zamknij</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL COOKIES -->
+    <div id="cookies-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-md hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-lg w-full max-h-[85vh] flex flex-col overflow-hidden border border-slate-200 shadow-2xl">
+            <div class="p-6 bg-bk-slate text-white flex justify-between items-center">
+                <h3 class="font-bold text-sm">Polityka Plików Cookies</h3>
+                <button onclick="closeModal('cookies-modal')" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 overflow-y-auto text-xs text-slate-600 space-y-3 leading-relaxed">
+                <p>Strona nie uruchamia obecnie narzędzi analitycznych ani reklamowych. Mapa Google jest opcjonalna i jest pobierana dopiero po akceptacji cookies opcjonalnych. Wybór zamyka komunikat do odświeżenia strony i nie jest zapisywany w pamięci lokalnej ani trwałych cookies. Pełne informacje zawiera <a href="polityka-cookies.html" class="text-bk-blue font-bold underline">polityka plików cookies</a>.</p>
+            </div>
+            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+                <button onclick="closeModal('cookies-modal')" class="px-6 py-2.5 bg-slate-800 text-white font-bold text-xs rounded-xl">Zamknij</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            function setMobileMenuState(isOpen) {
+                var menu = document.getElementById('mobile-menu');
+                var button = document.getElementById('mobile-menu-button');
+                if (!menu || !button) return;
+                menu.classList.toggle('hidden', !isOpen);
+                button.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                button.setAttribute('aria-label', isOpen ? 'Zamknij menu' : 'Otwórz menu');
+            }
+
+            window.toggleMobileMenu = function () {
+                var menu = document.getElementById('mobile-menu');
+                if (!menu) return;
+                setMobileMenuState(menu.classList.contains('hidden'));
+            };
+
+            window.closeMobileMenu = function () {
+                setMobileMenuState(false);
+            };
+
+            window.openModal = function (id) {
+                var m = document.getElementById(id);
+                if (m) {
+                    m.classList.remove('hidden');
+                    m.classList.add('flex');
+                }
+            };
+
+            window.closeModal = function (id) {
+                var m = document.getElementById(id);
+                if (m) {
+                    m.classList.add('hidden');
+                    m.classList.remove('flex');
+                }
+            };
+
+            window.selectProgram = function (optionValue) {
+                var select = document.getElementById('sektor-select');
+                if (!select) return;
+                for (var i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value === optionValue) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+            };
+
+            window.showCookieBanner = function () {
+                var banner = document.getElementById('cookie-banner');
+                if (banner) banner.classList.remove('hidden');
+            };
+
+            window.hideCookieBanner = function () {
+                var banner = document.getElementById('cookie-banner');
+                if (banner) banner.classList.add('hidden');
+            };
+
+            window.acceptCookies = function () {
+                var map = document.getElementById('google-map');
+                var placeholder = document.getElementById('map-placeholder');
+                if (map && map.dataset.src) {
+                    map.src = map.dataset.src;
+                    map.classList.remove('hidden');
+                    if (placeholder) placeholder.classList.add('hidden');
+                }
+                window.hideCookieBanner();
+            };
+
+            window.rejectCookies = function () {
+                window.hideCookieBanner();
+            };
+
+            document.addEventListener('DOMContentLoaded', function () {
+                window.showCookieBanner();
+
+                var menuButton = document.getElementById('mobile-menu-button');
+                if (menuButton) {
+                    menuButton.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        window.toggleMobileMenu();
+                    });
+                }
+
+                var mobileLinks = document.querySelectorAll('#mobile-menu a');
+                for (var i = 0; i < mobileLinks.length; i++) {
+                    mobileLinks[i].addEventListener('click', function () {
+                        window.closeMobileMenu();
+                    });
+                }
+            });
+        })();
+    </script>
+
+    <script>
+        window.formspree = window.formspree || function () {
+            (window.formspree.q = window.formspree.q || []).push(arguments);
+        };
+        window.formspree('initForm', {
+            formElement: '#contact-form',
+            formId: 'mppzdpky',
+            renderSuccess: ({ form }) => {
+                form.className = 'space-y-5';
+                form.innerHTML = `
+                    <div role="status" aria-live="polite" class="rounded-2xl border border-blue-200 bg-blue-50 p-6 sm:p-8 text-center">
+                        <div class="mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-full navy-gradient-bg text-white shadow-md" aria-hidden="true">
+                            <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="m5 12 4 4L19 6"/></svg>
+                        </div>
+                        <p class="text-xs font-extrabold uppercase tracking-[0.2em] text-bk-blue">Fundacja BK Capital</p>
+                        <h3 class="mt-2 font-sans text-2xl sm:text-3xl font-extrabold text-bk-slate">Dziękujemy za zgłoszenie!</h3>
+                        <p class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-600">Twoja wiadomość została przekazana do zespołu Fundacji BK Capital. Skontaktujemy się z Tobą tak szybko, jak to możliwe.</p>
+                        <div class="mt-6 flex flex-col sm:flex-row justify-center gap-3">
+                            <a href="mailto:kontakt@fundacjabkcapital.pl" class="rounded-xl navy-gradient-bg px-5 py-3 text-xs font-bold text-white hover:brightness-110">Napisz bezpośrednio</a>
+                            <a href="#o-nas" class="rounded-xl border border-slate-300 bg-white px-5 py-3 text-xs font-bold text-bk-slate hover:bg-slate-50">Wróć do strony</a>
+                        </div>
+                    </div>`;
+            }
+        });
+    </script>
+    <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+</body>
+</html>
